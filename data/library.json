@@ -2,7 +2,7 @@
  "totals": {
   "files": 32912,
   "bytes": 34495351795,
-  "works": 145
+  "works": 185
  },
  "shelves": [
   {
@@ -392,6 +392,16 @@
     "PDF": 10
    },
    "works": 10
+  },
+  {
+   "id": "open-archive",
+   "en": "Free PDF Archive",
+   "vi": "Kho PDF Miễn phí",
+   "count": 40,
+   "formats": {
+    "PDF": 40
+   },
+   "works": 40
   }
  ],
  "collections": [
@@ -492,6 +502,13 @@
    "meta": "10 annotated titles",
    "ben": "Short cycles, empirical planning and the engineering craft behind them.",
    "bvi": "Chu kỳ ngắn, lập kế hoạch thực nghiệm và nghề kỹ thuật phía sau."
+  },
+  {
+   "shelf": "open-archive",
+   "en": "Project Management Catalog — archive.org",
+   "meta": "500 catalogued / 6,569 matches",
+   "ben": "Forty freely downloadable PDFs linked from the shared Drive folder, with the full 500-title catalog.",
+   "bvi": "Bốn mươi PDF tải tự do được liên kết từ thư mục Drive dùng chung, kèm danh mục 500 đầu sách."
   }
  ]
 }
