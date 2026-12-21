@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>ProPMworld Podcast &amp; Sách nói PMBOK (Tiếng Việt)</title>
+    <link>https://propmworld.github.io/vi/podcast/</link>
+    <language>vi</language>
+    <description>20 tập sách nói và podcast về PMBOK và chứng chỉ PMP bằng tiếng Việt.</description>
+    <itunes:author>ProPMworld</itunes:author>
+    <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-01-lifecycle-overview-1024.jpg"/>
+    <item>
+      <title>Vòng đời Quản lý Dự án: Từ Khởi tạo đến Đóng dự án</title>
+      <description>PMBOK Process Groups · Episode 01</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-01-lifecycle-overview-vi.mp3" length="18257324" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-01-lifecycle-overview-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>456</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-01-lifecycle-overview-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản trị Dự án, Chương trình và Danh mục đầu tư</title>
+      <description>OPM &amp; Digital Hospital Case · Episode 02</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-02-project-program-portfolio-vi.mp3" length="17943404" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-02-project-program-portfolio-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>448</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-02-project-program-portfolio-1024.jpg"/>
+    </item>
+    <item>
+      <title>Mô hình Dự báo, Thích ứng và Kết hợp (Hybrid)</title>
+      <description>Delivery Lifecycles · Episode 03</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-03-predictive-vs-agile-vi.mp3" length="16479404" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-03-predictive-vs-agile-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>412</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-03-predictive-vs-agile-1024.jpg"/>
+    </item>
+    <item>
+      <title>Ma trận Quy trình PMBOK: So sánh Ấn bản 6, 7 và 8</title>
+      <description>PMBOK Evolution · Episode 04</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-04-pmbok-editions-matrix-vi.mp3" length="15588524" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-04-pmbok-editions-matrix-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>390</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-04-pmbok-editions-matrix-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản lý Tích hợp Dự án và Tôn chỉ Dự án (Project Charter)</title>
+      <description>Integration &amp; Change Control · Episode 05</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-05-project-charter-integration-vi.mp3" length="15944684" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-05-project-charter-integration-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>399</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-05-project-charter-integration-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản lý Phạm vi và Cấu trúc Phân chia Công việc (WBS)</title>
+      <description>Scope &amp; WBS · Episode 06</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-06-scope-wbs-vi.mp3" length="18525164" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-06-scope-wbs-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>463</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-06-scope-wbs-1024.jpg"/>
+    </item>
+    <item>
+      <title>Đường cơ sở Tiến độ, Đường găng (CPM) và PERT</title>
+      <description>Schedule Management · Episode 07</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-07-schedule-cpm-pert-vi.mp3" length="17313644" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-07-schedule-cpm-pert-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>433</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-07-schedule-cpm-pert-1024.jpg"/>
+    </item>
+    <item>
+      <title>Đường cơ sở Chi phí và Quản lý Giá trị Đạt được (EVM)</title>
+      <description>Cost &amp; EVM · Episode 08</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-08-cost-evm-vi.mp3" length="17920364" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-08-cost-evm-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>448</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-08-cost-evm-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản lý Chất lượng, Chi phí Chất lượng và Bảng kiểm</title>
+      <description>Quality Management · Episode 09</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-09-quality-management-vi.mp3" length="15371564" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-09-quality-management-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>384</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-09-quality-management-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản lý Nguồn lực, Ma trận RACI và Đội ngũ Hiệu suất cao</title>
+      <description>Resources &amp; RACI · Episode 10</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-10-resource-raci-vi.mp3" length="15923564" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-10-resource-raci-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>398</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-10-resource-raci-1024.jpg"/>
+    </item>
+    <item>
+      <title>Gắn kết Các bên liên quan và Truyền thông Dự án</title>
+      <description>Stakeholders &amp; Comms · Episode 11</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-11-communications-stakeholders-vi.mp3" length="18049004" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-11-communications-stakeholders-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>451</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-11-communications-stakeholders-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản lý Rủi ro, Sổ đăng ký Rủi ro và 59 Yếu tố Rủi ro Xếp hạng</title>
+      <description>Risk &amp; QLDA · Episode 12</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-12-risk-register-vi.mp3" length="17669804" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-12-risk-register-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>442</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-12-risk-register-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản lý Mua sắm và Các loại Hợp đồng Dự án</title>
+      <description>Procurement · Episode 13</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-13-procurement-contracts-vi.mp3" length="16124204" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-13-procurement-contracts-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>403</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-13-procurement-contracts-1024.jpg"/>
+    </item>
+    <item>
+      <title>Lộ trình Chứng chỉ PMP: Kế hoạch 12 tuần và Cấu trúc Đề thi</title>
+      <description>PMP Prep · Episode 14</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-14-certification-track-vi.mp3" length="16324844" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-14-certification-track-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>408</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-14-certification-track-1024.jpg"/>
+    </item>
+    <item>
+      <title>Lĩnh vực PMP I — Con người: Lãnh đạo, Xung đột và Trao quyền</title>
+      <description>PMP Domain I · Episode 15</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-15-domain-people-vi.mp3" length="15841004" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-15-domain-people-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>396</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-15-domain-people-1024.jpg"/>
+    </item>
+    <item>
+      <title>Lĩnh vực PMP II — Quy trình: Thực thi, Trao giá trị và Quản trị</title>
+      <description>PMP Domain II · Episode 16</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-16-domain-process-vi.mp3" length="18413804" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-16-domain-process-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>460</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-16-domain-process-1024.jpg"/>
+    </item>
+    <item>
+      <title>Lĩnh vực PMP III — Môi trường Kinh doanh: Tuân thủ, Lợi ích và Thay đổi</title>
+      <description>PMP Domain III · Episode 17</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-17-domain-business-vi.mp3" length="17625644" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-17-domain-business-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>441</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-17-domain-business-1024.jpg"/>
+    </item>
+    <item>
+      <title>Bộ công cụ Thẩm định Tài chính: NPV, IRR, Hoàn vốn và BCR</title>
+      <description>Capital Appraisal · Episode 18</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-18-financial-appraisal-vi.mp3" length="18950444" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-18-financial-appraisal-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>474</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-18-financial-appraisal-1024.jpg"/>
+    </item>
+    <item>
+      <title>Giao nhận Agile và Thích ứng: Scrum, Kanban và Mở rộng Hybrid</title>
+      <description>Agile Delivery · Episode 19</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-19-agile-scrum-kanban-vi.mp3" length="15671084" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-19-agile-scrum-kanban-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>392</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-19-agile-scrum-kanban-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quản lý Dự án Thực tiễn (QLDA): Dự án Vốn và Bảo vệ trước Hội đồng</title>
+      <description>QLDA Practice · Episode 20</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-20-qlda-vietnam-practice-vi.mp3" length="17057324" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-20-qlda-vietnam-practice-vi</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>426</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-20-qlda-vietnam-practice-1024.jpg"/>
+    </item>
+  </channel>
+</rss>

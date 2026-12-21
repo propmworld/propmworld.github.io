@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>ProPMworld Podcast &amp; PMBOK Audiobooks</title>
+    <link>https://propmworld.github.io/podcast/</link>
+    <language>en</language>
+    <description>20 episodes covering PMBOK and the PMP Certification Track.</description>
+    <itunes:author>ProPMworld</itunes:author>
+    <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-01-lifecycle-overview-1024.jpg"/>
+    <item>
+      <title>The Project Management Lifecycle: From Initiating to Closing</title>
+      <description>PMBOK Process Groups · Episode 01</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-01-lifecycle-overview-en.mp3" length="18731564" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-01-lifecycle-overview-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>468</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-01-lifecycle-overview-1024.jpg"/>
+    </item>
+    <item>
+      <title>Project, Program, and Portfolio Governance</title>
+      <description>OPM &amp; Digital Hospital Case · Episode 02</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-02-project-program-portfolio-en.mp3" length="20107244" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-02-project-program-portfolio-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>503</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-02-project-program-portfolio-1024.jpg"/>
+    </item>
+    <item>
+      <title>Predictive, Adaptive, and Hybrid Delivery</title>
+      <description>Delivery Lifecycles · Episode 03</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-03-predictive-vs-agile-en.mp3" length="17324204" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-03-predictive-vs-agile-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>433</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-03-predictive-vs-agile-1024.jpg"/>
+    </item>
+    <item>
+      <title>The PMBOK Process Matrix: 6th, 7th, and 8th Editions Compared</title>
+      <description>PMBOK Evolution · Episode 04</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-04-pmbok-editions-matrix-en.mp3" length="18220844" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-04-pmbok-editions-matrix-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>456</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-04-pmbok-editions-matrix-1024.jpg"/>
+    </item>
+    <item>
+      <title>Project Integration Management and the Project Charter</title>
+      <description>Integration &amp; Change Control · Episode 05</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-05-project-charter-integration-en.mp3" length="17438444" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-05-project-charter-integration-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>436</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-05-project-charter-integration-1024.jpg"/>
+    </item>
+    <item>
+      <title>Scope Management and the Work Breakdown Structure</title>
+      <description>Scope &amp; WBS · Episode 06</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-06-scope-wbs-en.mp3" length="19476524" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-06-scope-wbs-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>487</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-06-scope-wbs-1024.jpg"/>
+    </item>
+    <item>
+      <title>Schedule Baseline, Critical Path Method, and PERT</title>
+      <description>Schedule Management · Episode 07</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-07-schedule-cpm-pert-en.mp3" length="17917484" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-07-schedule-cpm-pert-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>448</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-07-schedule-cpm-pert-1024.jpg"/>
+    </item>
+    <item>
+      <title>Cost Baseline and Earned Value Management (EVM)</title>
+      <description>Cost &amp; EVM · Episode 08</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-08-cost-evm-en.mp3" length="18714284" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-08-cost-evm-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>468</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-08-cost-evm-1024.jpg"/>
+    </item>
+    <item>
+      <title>Quality Management, Cost of Quality, and Quality Checklists</title>
+      <description>Quality Management · Episode 09</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-09-quality-management-en.mp3" length="17659244" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-09-quality-management-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>441</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-09-quality-management-1024.jpg"/>
+    </item>
+    <item>
+      <title>Resource Management, RACI Matrices, and High-Performing Teams</title>
+      <description>Resources &amp; RACI · Episode 10</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-10-resource-raci-en.mp3" length="17328044" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-10-resource-raci-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>433</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-10-resource-raci-1024.jpg"/>
+    </item>
+    <item>
+      <title>Stakeholder Engagement and Project Communications</title>
+      <description>Stakeholders &amp; Comms · Episode 11</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-11-communications-stakeholders-en.mp3" length="19473644" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-11-communications-stakeholders-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>487</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-11-communications-stakeholders-1024.jpg"/>
+    </item>
+    <item>
+      <title>Risk Management, Risk Registers, and the 59 Ranked Risk Factors</title>
+      <description>Risk &amp; QLDA · Episode 12</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-12-risk-register-en.mp3" length="19733804" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-12-risk-register-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>493</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-12-risk-register-1024.jpg"/>
+    </item>
+    <item>
+      <title>Procurement Management and Contract Types</title>
+      <description>Procurement · Episode 13</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmbok-13-procurement-contracts-en.mp3" length="18188204" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmbok-13-procurement-contracts-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>455</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmbok-13-procurement-contracts-1024.jpg"/>
+    </item>
+    <item>
+      <title>The PMP Certification Track: 12-Week Study Plan and Exam Blueprint</title>
+      <description>PMP Prep · Episode 14</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-14-certification-track-en.mp3" length="18016364" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-14-certification-track-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>450</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-14-certification-track-1024.jpg"/>
+    </item>
+    <item>
+      <title>PMP Domain I — People: Leadership, Conflict, and Team Enablement</title>
+      <description>PMP Domain I · Episode 15</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-15-domain-people-en.mp3" length="17487404" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-15-domain-people-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>437</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-15-domain-people-1024.jpg"/>
+    </item>
+    <item>
+      <title>PMP Domain II — Process: Execution, Value Delivery, and Governance</title>
+      <description>PMP Domain II · Episode 16</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-16-domain-process-en.mp3" length="19811564" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-16-domain-process-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>495</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-16-domain-process-1024.jpg"/>
+    </item>
+    <item>
+      <title>PMP Domain III — Business Environment: Compliance, Benefits, and Change</title>
+      <description>PMP Domain III · Episode 17</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-17-domain-business-en.mp3" length="19021484" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-17-domain-business-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>476</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-17-domain-business-1024.jpg"/>
+    </item>
+    <item>
+      <title>The Financial Appraisal Toolkit: NPV, IRR, Payback, and Benefit-Cost Ratio</title>
+      <description>Capital Appraisal · Episode 18</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-18-financial-appraisal-en.mp3" length="20660204" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-18-financial-appraisal-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>516</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-18-financial-appraisal-1024.jpg"/>
+    </item>
+    <item>
+      <title>Agile and Adaptive Delivery: Scrum, Kanban, and Hybrid Scaling</title>
+      <description>Agile Delivery · Episode 19</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-19-agile-scrum-kanban-en.mp3" length="17241644" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-19-agile-scrum-kanban-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>431</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-19-agile-scrum-kanban-1024.jpg"/>
+    </item>
+    <item>
+      <title>Project Management in Practice (QLDA): Capital Projects and Board Defense</title>
+      <description>QLDA Practice · Episode 20</description>
+      <enclosure url="https://archive.org/download/propmworld-podcast-media/pmp-20-qlda-vietnam-practice-en.mp3" length="18576044" type="audio/mpeg"/>
+      <guid isPermaLink="false">pmp-20-qlda-vietnam-practice-en</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:39 +0000</pubDate>
+      <itunes:duration>464</itunes:duration>
+      <itunes:image href="https://propmworld.github.io/assets/podcast/pmp-20-qlda-vietnam-practice-1024.jpg"/>
+    </item>
+  </channel>
+</rss>
