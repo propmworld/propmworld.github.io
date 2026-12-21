@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="ProPMworld | Project &amp; Program Management Intelligence" data-title-vi="ProPMworld | Trí tuệ Quản lý Dự án &amp; Chương trình" data-title-es="ProPMworld | Inteligencia de Gestión de Proyectos y Programas">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProPMworld | Project &amp; Program Management Intelligence</title>
+<meta name="description" content="A working knowledge portal for project management, program and portfolio governance, agile delivery, risk, and PM leadership. English / Español / Tiếng Việt.">
+<meta name="theme-color" content="#fbf6ee">
+<link rel="canonical" href="https://propmworld.github.io/">
+<meta property="og:site_name" content="ProPMworld">
+<meta property="og:title" content="ProPMworld | Project &amp; Program Management Intelligence">
+<meta property="og:description" content="Project delivery, program governance, portfolio strategy and PM leadership — one integrated framework. Trilingual EN / ES / VI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://propmworld.github.io/">
+<meta property="og:image" content="https://propmworld.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ProPMworld — where delivery, governance and benefits meet: a project and program management knowledge base, a curated research library, and one interactive map.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ProPMworld | Project &amp; Program Management Intelligence">
+<meta name="twitter:description" content="Project delivery, program governance, portfolio strategy and PM leadership — one integrated framework. Bilingual EN / VI.">
+<meta name="twitter:image" content="https://propmworld.github.io/assets/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://propmworld.github.io/#website",
+  "url": "https://propmworld.github.io/",
+  "name": "ProPMworld",
+  "alternateName": "ProPMworld Project & Program Management Knowledge Portal",
+  "description": "A working knowledge portal for project management, program and portfolio governance, agile delivery, risk and PM leadership.",
+  "inLanguage": ["en", "vi", "es"],
+  "publisher": {
+    "@type": "Organization",
+    "name": "ProPMworld",
+    "url": "https://propmworld.github.io/",
+    "email": "pbizintel@gmail.com"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-vi="Chuyển đến nội dung" data-es="Saltar al contenido">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+  <symbol id="i-robot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M8 14h.01M16 14h.01M9 17.5h6"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 8.5 12 4l10 4.5-10 4.5z"/><path d="M6 11v4.2c0 1.6 2.7 2.8 6 2.8s6-1.2 6-2.8V11M22 8.5V14"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z"/><path d="M12 9v5M12 17h.01"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="5" rx="1"/><rect x="15" y="10" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><path d="M6 8v8M9 6h4a2 2 0 0 1 2 2v5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="18" r="2.4"/><path d="M12 7.4v4.6M12 12 6.6 16M12 12l5.4 4"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12.5 16V8M17 16v-6"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5.5 5.5L20 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></symbol>
+  <symbol id="i-money" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+</svg>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="ProPMworld">
+      <span class="brand-mark"><svg class="ico"><use href="#i-bolt"/></svg></span>
+      <span class="brand-text">ProPM<span class="accent">world</span></span>
+      <span class="brand-tag" data-vi="Cổng tri thức" data-es="Portal de Conocimiento">Knowledge Portal</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary" data-vi-aria="Điều hướng chính">
+      <a class="nav-link" href="#lifecycle" data-vi="Vòng đời" data-es="Ciclo de Vida">Lifecycle</a>
+      <a class="nav-link" href="#convergence" data-vi="Dự án / Chương trình / Danh mục">Project / Program / Portfolio</a>
+      <a class="nav-link" href="#delivery" data-vi="Triển khai" data-es="Entrega">Delivery</a>
+      <a class="nav-link" href="#automation" data-vi="Hệ tri thức PM" data-es="Cuerpo de Conocimiento PM">PM BoK</a>
+      <a class="nav-link" href="#career" data-vi="Lộ trình" data-es="Hoja de Ruta">Career</a>
+      <a class="nav-link" href="#mba-strategy" data-vi="Chiến lược Chương trình" data-es="Estrategia de Programas">Program Strategy</a>
+      <a class="nav-link" href="#risk-management" data-vi="Ma trận rủi ro" data-es="Matriz de Riesgo">Risk Matrix</a>
+      <a class="nav-link" href="MBAPM/index.html" data-vi="Chương trình / PM" data-es="Programa / PM">Programme</a>
+      <a class="nav-link" href="books/index.html" data-vi="Thư viện" data-es="Biblioteca">Library</a>
+      <a class="nav-link" href="mindmap/index.html" data-vi="Sơ đồ" data-es="Mapa Mental">Mind Map</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ" data-vi-aria="Ngôn ngữ" data-es-aria="Idioma">
+        <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang-btn" type="button" data-lang="vi" aria-pressed="false">VI</button>
+        <button class="lang-btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button class="icon-btn" id="headerSearchBtn" type="button" aria-label="Search the portal" data-vi-aria="Tìm kiếm trong cổng" data-es-aria="Buscar en el portal">
+        <svg class="ico"><use href="#i-search"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" data-vi-aria="Mở menu" data-es-aria="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <svg class="ico"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="kicker"><span class="pulse"></span> <span data-vi="Hạ tầng Tri thức Quản lý Dự án" data-es="Infraestructura de Conocimiento en Gestión de Proyectos">Project Management Knowledge Infrastructure</span></p>
+      <h1>
+        <span data-vi="Quản lý Dự án &amp;" data-es="Gestión de Proyectos y">Project &amp; Program</span><br>
+        <span class="grad" data-vi="Chương trình — Trí tuệ" data-es="Programas — Inteligencia">Management Intelligence</span>
+      </h1>
+      <p class="lede" data-vi="Giao điểm thực chiến giữa bàn giao dự án, quản trị chương trình, chiến lược danh mục và lãnh đạo PM — dành cho những người phải mang lại kết quả, chứ không chỉ mô tả kế hoạch." data-es="El punto de encuentro práctico entre la entrega de proyectos, la gobernanza de programas, la estrategia de portafolio y el liderazgo PM — para quienes deben entregar resultados, no solo describir planes.">
+        The working intersection of project delivery, program governance, portfolio strategy, and PM leadership —
+        built for the people who have to deliver the outcome, not just describe the plan.
+      </p>
+
+      <div class="search-block">
+        <div class="search-shell">
+          <svg class="ico search-ico"><use href="#i-search"/></svg>
+          <input type="search" id="portalSearch" placeholder="Filter processes, frameworks, artifacts or mitigations…" data-vi-ph="Lọc quy trình, khung, tài liệu hoặc biện pháp giảm thiểu…" data-es-ph="Filtra procesos, marcos, artefactos o mitigaciones…" autocomplete="off" aria-label="Search the portal" data-vi-aria="Tìm kiếm trong cổng" data-es-aria="Buscar en el portal">
+          <button class="search-clear" id="searchClear" type="button" aria-label="Clear search" data-vi-aria="Xóa tìm kiếm" data-es-aria="Borrar búsqueda" hidden>
+            <svg class="ico"><use href="#i-close"/></svg>
+          </button>
+          <kbd class="search-kbd">/</kbd>
+        </div>
+        <div class="search-meta">
+          <span class="search-count" id="searchCount" aria-live="polite"></span>
+          <div class="quick-chips" id="quickChips">
+            <button class="chip" type="button" data-q="PMBOK">PMBOK</button>
+            <button class="chip" type="button" data-q="PgMP">PgMP</button>
+            <button class="chip" type="button" data-q="Agile">Agile</button>
+            <button class="chip" type="button" data-q="EVM">EVM</button>
+            <button class="chip" type="button" data-q="P80">P80</button>
+          </div>
+        </div>
+      </div>
+
+      <dl class="hero-stats">
+        <div class="stat"><dt>5</dt><dd data-vi="Nhóm quy trình" data-es="Grupos de procesos">Process groups mapped</dd></div>
+        <div class="stat"><dt>10</dt><dd data-vi="Lĩnh vực tri thức" data-es="Áreas de conocimiento">Knowledge areas</dd></div>
+        <div class="stat"><dt>3</dt><dd data-vi="Tầng quản trị" data-es="Capas de gobernanza">Governance layers</dd></div>
+        <div class="stat"><dt>36</dt><dd data-vi="Nút trên sơ đồ tri thức" data-es="Nodos en el mapa">Nodes on the knowledge map</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="gateway" aria-label="New sections">
+    <div class="container">
+      <p class="gateway-kicker"><span class="pulse"></span> <span data-vi="Đi thẳng vào" data-es="Ir directamente a">Go straight to</span></p>
+      <div class="gateway-grid">
+        <a class="gw s-item" href="MBAPM/index.html">
+          <span class="gw-ico"><svg class="ico"><use href="#i-cap"/></svg></span>
+          <span class="gw-body">
+            <span class="gw-tag" data-vi="Học liệu" data-es="Programa">Programme</span>
+            <strong data-vi="PM × Quản lý Chương trình" data-es="PM × Gestión de Programas">PM × Program Management</strong>
+            <span class="gw-d" data-vi="Lộ trình PMP, vòng đời chương trình, bản đồ lợi ích, năm lộ trình đọc và khung nghiên cứu." data-es="Ruta PMP, ciclo de vida de programas, mapa de beneficios, cinco rutas de lectura y un marco de investigación.">The PMP track, the program lifecycle, a benefits map, five reading paths and a research framework.</span>
+          </span>
+          <svg class="ico gw-go"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="gw s-item" href="books/index.html">
+          <span class="gw-ico"><svg class="ico"><use href="#i-doc"/></svg></span>
+          <span class="gw-body">
+            <span class="gw-tag" data-vi="Thư viện" data-es="Biblioteca">Library</span>
+            <strong data-vi="Thư viện Nghiên cứu">The Research Library</strong>
+            <span class="gw-d" data-vi="Các tác phẩm có chú giải về quản lý dự án, chương trình &amp; danh mục, agile, rủi ro, lãnh đạo và chiến lược." data-es="Obras anotadas sobre gestión de proyectos, programas y portafolios, agile, riesgo, liderazgo y estrategia.">Annotated works on project management, program &amp; portfolio, agile delivery, risk, leadership and strategy.</span>
+          </span>
+          <svg class="ico gw-go"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="gw s-item" href="vi/books/index.html">
+          <span class="gw-ico"><svg class="ico"><use href="#i-globe"/></svg></span>
+          <span class="gw-body">
+            <span class="gw-tag" data-vi="Tiếng Việt" data-es="Vietnamita">Vietnamese</span>
+            <strong data-vi="Thư viện tiếng Việt" data-es="Biblioteca en Vietnamita">Thư viện tiếng Việt</strong>
+            <span class="gw-d" data-vi="Cùng thư viện, giao diện và chú giải tiếng Việt." data-es="La misma biblioteca, con interfaz y anotaciones en vietnamita.">The same library, with Vietnamese interface and annotations.</span>
+          </span>
+          <svg class="ico gw-go"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="gw s-item" href="mindmap/index.html">
+          <span class="gw-ico"><svg class="ico"><use href="#i-net"/></svg></span>
+          <span class="gw-body">
+            <span class="gw-tag" data-vi="Bản đồ" data-es="Mapa">Map</span>
+            <strong data-vi="Sơ đồ Tri thức" data-es="El Mapa de Conocimiento">The Knowledge Map</strong>
+            <span class="gw-d" data-vi="36 nút, 5 nhánh — toàn bộ cổng trên một sơ đồ tương tác." data-es="36 nodos, 5 ramas — todo el portal en un mapa interactivo.">36 nodes, 5 branches — the entire portal on one interactive map.</span>
+          </span>
+          <svg class="ico gw-go"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container content" id="content">
+
+    <!-- 01 LIFECYCLE -->
+    <section class="knowledge-card" id="lifecycle" data-title="project management lifecycle process groups initiating planning executing monitoring controlling closing charter WBS baseline" data-title-vi="vòng đời quản lý dự án nhóm quy trình khởi động lập kế hoạch thực thi giám sát kiểm soát kết thúc">
+      <div class="card-head">
+        <div class="card-index">01</div>
+        <div class="card-title">
+          <h2 data-vi="Vòng đời Quản lý Dự án" data-es="Ciclo de Vida de Gestión de Proyectos">The Project Management Lifecycle</h2>
+          <p class="card-sub" data-vi="Năm nhóm quy trình. Một dòng chảy có kiểm soát từ điều lệ được ký đến lợi ích được bàn giao." data-es="Cinco grupos de procesos. Un flujo controlado desde el acta firmada hasta la entrega de beneficios.">Five process groups. One controlled flow from a signed charter to benefits handed over.</p>
+        </div>
+        <span class="badge" data-vi="Nền tảng" data-es="Fundamentos">Foundations</span>
+      </div>
+
+      <div class="sector-chain">
+        <article class="sector-card s-item">
+          <div class="sector-num">01</div>
+          <h3 data-vi="Khởi động" data-es="Iniciación">Initiating</h3>
+          <p class="sector-role" data-vi="Trao quyền cho công việc">Authorise the work</p>
+          <p data-vi="Xác định mục đích, các bên liên quan, phạm vi cao nhất và cam kết của nhà tài trợ.">Define purpose, stakeholders, high-level scope and the sponsor's commitment.</p>
+          <ul class="tag-list"><li>Project charter</li><li data-vi="Đăng ký bên liên quan">Stakeholder register</li><li data-vi="Trường hợp kinh doanh">Business case</li><li data-vi="Nhật ký giả định">Assumption log</li></ul>
+          <p class="sector-foot" data-vi="Không có điều lệ thì không có quyền — chưa ký thì không được cam kết chi phí.">No charter, no authority — the manager cannot commit spend until it is signed.</p>
+        </article>
+        <div class="chain-link" aria-hidden="true"><svg class="ico"><use href="#i-chevron"/></svg></div>
+        <article class="sector-card s-item">
+          <div class="sector-num">02</div>
+          <h3 data-vi="Lập kế hoạch" data-es="Planificación">Planning</h3>
+          <p class="sector-role" data-vi="Xây dựng đường cơ sở">Build the baseline</p>
+          <p data-vi="Biến ý định thành kế hoạch thực thi: phạm vi, tiến độ, chi phí, chất lượng, nguồn lực, truyền thông, rủi ro, mua sắm và mức độ gắn kết.">Turn intent into an executable plan across scope, schedule, cost, quality, resources, communications, risk, procurement and engagement.</p>
+          <ul class="tag-list"><li>WBS</li><li data-vi="Cơ sở tiến độ">Schedule baseline</li><li data-vi="Cơ sở chi phí">Cost baseline</li><li data-vi="Sổ rủi ro">Risk register</li><li>RACI</li></ul>
+          <p class="sector-foot" data-vi="Kế hoạch không đo lường được thì không kiểm soát được.">A plan that cannot be measured cannot be controlled.</p>
+        </article>
+        <div class="chain-link" aria-hidden="true"><svg class="ico"><use href="#i-chevron"/></svg></div>
+        <article class="sector-card s-item">
+          <div class="sector-num">03</div>
+          <h3 data-vi="Thực thi" data-es="Ejecución">Executing</h3>
+          <p class="sector-role" data-vi="Bàn giao công việc">Deliver the work</p>
+          <p data-vi="Chỉ đạo đội ngũ, mua sắm, truyền thông và tạo ra các sản phẩm bàn giao theo kế hoạch.">Direct the team, procure, communicate and produce the deliverables against the plan.</p>
+          <ul class="tag-list"><li data-vi="Gói công việc">Work packages</li><li data-vi="Báo cáo trạng thái">Status reports</li><li data-vi="Yêu cầu thay đổi">Change requests</li><li data-vi="Phát triển đội ngũ">Team development</li></ul>
+          <p class="sector-foot" data-vi="Giá trị được tạo ra ở đây — và kỷ luật cũng bị thử thách nhiều nhất ở đây.">This is where value is physically created — and where discipline is most tested.</p>
+        </article>
+        <div class="chain-link" aria-hidden="true"><svg class="ico"><use href="#i-chevron"/></svg></div>
+        <article class="sector-card s-item">
+          <div class="sector-num">04</div>
+          <h3 data-vi="Giám sát &amp; Kiểm soát" data-es="Monitoreo y Control">Monitoring &amp; Controlling</h3>
+          <p class="sector-role" data-vi="Giữ đúng mục tiêu">Keep it on target</p>
+          <p data-vi="So sánh thực tế với đường cơ sở, phân tích sai lệch và điều chỉnh thông qua kiểm soát thay đổi tích hợp.">Compare actual against baseline, analyse variance, and steer through integrated change control.</p>
+          <ul class="tag-list"><li>EVM</li><li data-vi="Phân tích sai lệch">Variance analysis</li><li data-vi="Nhật ký thay đổi">Change log</li><li data-vi="Dự báo">Forecasts</li></ul>
+          <p class="sector-foot" data-vi="Không phải pha sau thực thi — nó chạy song song, mỗi tuần.">Not a phase after execution — it runs alongside it, every week.</p>
+        </article>
+        <div class="chain-link" aria-hidden="true"><svg class="ico"><use href="#i-chevron"/></svg></div>
+        <article class="sector-card s-item">
+          <div class="sector-num">05</div>
+          <h3 data-vi="Kết thúc" data-es="Cierre">Closing</h3>
+          <p class="sector-role" data-vi="Chuyển giao giá trị">Release the value</p>
+          <p data-vi="Xác nhận nghiệm thu, chuyển giao quyền sở hữu, đóng hợp đồng, giải phóng đội ngũ và lưu lại bài học kinh nghiệm.">Obtain acceptance, transfer ownership, close contracts, release the team, and capture lessons learned.</p>
+          <ul class="tag-list"><li data-vi="Nghiệm thu">Acceptance</li><li data-vi="Báo cáo cuối">Final report</li><li data-vi="Bài học kinh nghiệm">Lessons learned</li><li data-vi="Bàn giao lợi ích">Benefits handover</li></ul>
+          <p class="sector-foot" data-vi="Dự án chưa xong cho đến khi chủ sở hữu lợi ích đã nắm quyền.">A project is not done until the benefit owner has taken charge.</p>
+        </article>
+      </div>
+
+      <div class="note-strip">
+        <svg class="ico"><use href="#i-net"/></svg>
+        <p data-vi="&lt;strong&gt;Điểm giao thoa quan trọng:&lt;/strong&gt; giám sát không đợi thực thi kết thúc. Nó chạy cùng lúc, biến một kế hoạch tĩnh thành một hệ điều khiển sống."><strong>The overlap that matters:</strong> monitoring does not wait for execution to finish. It runs alongside it, turning a static plan into a live control system.</p>
+      </div>
+
+      <div class="sequence-strip">
+        <span class="seq-label" data-vi="Dòng quản trị">Governance flow</span>
+        <div class="seq-flow">
+          <span class="seq" data-vi="Điều lệ">Charter</span><i>→</i>
+          <span class="seq" data-vi="Đường cơ sở">Baseline</span><i>→</i>
+          <span class="seq" data-vi="Thực thi">Execute</span><i>→</i>
+          <span class="seq" data-vi="Kiểm soát">Control</span><i>→</i>
+          <span class="seq" data-vi="Lợi ích">Benefits</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 CONVERGENCE -->
+    <section class="knowledge-card" id="convergence" data-title="project program portfolio convergence PMP PgMP PfMP benefits governance strategic alignment" data-title-vi="hội tụ dự án chương trình danh mục PMP PgMP PfMP lợi ích quản trị">
+      <div class="card-head">
+        <div class="card-index">02</div>
+        <div class="card-title">
+          <h2 data-vi="Dự án / Chương trình / Danh mục" data-es="Proyecto / Programa / Portafolio">Project / Program / Portfolio</h2>
+          <p class="card-sub" data-vi="Ba tầng, ba ưu tiên, một chiến lược. Nhầm lẫn giữa chúng là khởi nguồn của thất bại." data-es="Tres capas, tres prioridades, una estrategia. Confundirlas es el origen del fracaso.">Three layers, three priorities, one strategy. Confusing them is how initiatives fail.</p>
+        </div>
+        <span class="badge badge-cyan" data-vi="Tích hợp" data-es="Integración">Integration</span>
+      </div>
+
+      <div class="tri-grid">
+        <article class="conv-card conv-ot s-item">
+          <div class="conv-head"><svg class="ico"><use href="#i-gear"/></svg><h3 data-vi="Dự án">Project</h3></div>
+          <p class="conv-role" data-vi="Một nỗ lực tạm thời để bàn giao một đầu ra xác định.">A temporary effort to deliver a defined output.</p>
+          <p class="conv-focus" data-vi="Bàn giao phạm vi đúng hạn, đúng ngân sách, đúng chất lượng.">Deliver scope on time, on budget, to quality.</p>
+          <ul class="plain-list">
+            <li data-vi="&lt;strong&gt;Điều lệ &amp; WBS&lt;/strong&gt; — ranh giới công việc và quyền hạn."><strong>Charter &amp; WBS</strong> — the boundary of work and authority.</li>
+            <li data-vi="&lt;strong&gt;Tiến độ &amp; đường cơ sở&lt;/strong&gt; — đo lường tiến triển thực tế."><strong>Schedule &amp; baseline</strong> — how real progress is measured.</li>
+            <li data-vi="&lt;strong&gt;Nghiệm thu&lt;/strong&gt; — đầu ra đượcchấp nhận."><strong>Acceptance</strong> — the output is formally accepted.</li>
+          </ul>
+        </article>
+        <article class="conv-card conv-it s-item">
+          <div class="conv-head"><svg class="ico"><use href="#i-tree"/></svg><h3 data-vi="Chương trình">Program</h3></div>
+          <p class="conv-role" data-vi="Nhóm dự án liên quan được quản lý chung để đạt lợi ích mà một dự án đơn lẻ không thể có.">A group of related projects managed together to capture benefits unavailable from any one.</p>
+          <p class="conv-focus" data-vi="Hiện thực hóa lợi ích và quản lý phụ thuộc chéo.">Realise benefits and manage interdependencies.</p>
+          <ul class="plain-list">
+            <li data-vi="&lt;strong&gt;Điều lệ chương trình&lt;/strong&gt; — ủy quyền và kỳ vọng lợi ích."><strong>Program charter</strong> — authority and benefit expectations.</li>
+            <li data-vi="&lt;strong&gt;Bản đồ lợi ích&lt;/strong&gt; — nối đầu ra tới kết quả."><strong>Benefits map</strong> — links outputs to outcomes.</li>
+            <li data-vi="&lt;strong&gt;Quản trị thành phần&lt;/strong&gt; — cổng và ranh giới trách nhiệm."><strong>Component governance</strong> — gates and decision rights.</li>
+          </ul>
+        </article>
+        <article class="conv-card conv-ai s-item">
+          <div class="conv-head"><svg class="ico"><use href="#i-robot"/></svg><h3 data-vi="Danh mục">Portfolio</h3></div>
+          <p class="conv-role" data-vi="Tập hợp chương trình, dự án và hoạt động vận hành được căn chỉnh theo chiến lược.">A collection of programmes, projects and operations aligned to strategy.</p>
+          <p class="conv-focus" data-vi="Chọn đúng việc và cân bằng nguồn lực.">Choose the right work and balance resources.</p>
+          <ul class="plain-list">
+            <li data-vi="&lt;strong&gt;Liên kết chiến lược&lt;/strong&gt; — mỗi khoản đầu tư có chủ đích rõ ràng."><strong>Strategic alignment</strong> — every investment has a stated purpose.</li>
+            <li data-vi="&lt;strong&gt;Ưu tiên &amp; cấp vốn&lt;/strong&gt; — phân bổ theo giá trị, không theo tiếng ồn."><strong>Prioritisation &amp; funding</strong> — allocate on value, not noise.</li>
+            <li data-vi="&lt;strong&gt;Cân bằng năng lực&lt;/strong&gt; — không quá tải đội ngũ."><strong>Capacity balancing</strong> — do not overload the organisation.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="table-wrap s-item">
+        <table class="data-table">
+          <caption class="sr-only">Comparison of project, program and portfolio priorities</caption>
+          <thead>
+            <tr><th scope="col" data-vi="Tiêu chí">Dimension</th><th scope="col" data-vi="Dự án">Project</th><th scope="col" data-vi="Chương trình">Program</th><th scope="col" data-vi="Danh mục">Portfolio</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" data-vi="Đơn vị quản lý">Primary unit</th>
+              <td data-vi="Một đầu ra hữu hình.">A defined, tangible output.</td>
+              <td data-vi="Tập hợp đầu ra tạo ra kết quả.">A set of outputs producing an outcome.</td>
+              <td data-vi="Tập hợp đầu tư tạo ra giá trị chiến lược.">A set of investments producing strategic value.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-vi="Ưu tiên hàng đầu">Top priority</th>
+              <td data-vi="&lt;span class=&quot;pill pill-red&quot;&gt;Thực thi&lt;/span&gt; đúng phạm vi, thời gian, chi phí."><span class="pill pill-red">Execution</span> scope, time, cost.</td>
+              <td data-vi="&lt;span class=&quot;pill pill-cyan&quot;&gt;Lợi ích&lt;/span&gt; hiện thực hóa và phụ thuộc."><span class="pill pill-cyan">Benefits</span> realisation and dependencies.</td>
+              <td data-vi="&lt;span class=&quot;pill pill-amber&quot;&gt;Lựa chọn&lt;/span&gt; đúng việc để đầu tư."><span class="pill pill-amber">Selection</span> of the right work.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-vi="Chân trời thời gian">Time horizon</th>
+              <td data-vi="Có mốc bắt đầu và kết thúc rõ ràng.">Defined start and end.</td>
+              <td data-vi="Dài hơn, theo từng giai đoạn lợi ích.">Longer, staged by benefit waves.</td>
+              <td data-vi="Liên tục, rà soát định kỳ.">Continuous, reviewed on a cycle.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-vi="Thước đo thành công">Success measure</th>
+              <td data-vi="Nghiệm thu và chất lượng đầu ra.">Acceptance and output quality.</td>
+              <td data-vi="Kết quả kinh doanh và mức độ áp dụng.">Business outcomes and adoption.</td>
+              <td data-vi="Hiệu suất đầu tư và khớp chiến lược.">Investment performance and strategic fit.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-head" data-vi="Ví dụ thực tế — mở rộng bệnh viện số">Worked example — a digital hospital expansion</h3>
+      <div class="layer-stack">
+        <article class="layer s-item">
+          <span class="layer-tag">PROJECT</span>
+          <div>
+            <h4 data-vi="Tầng đầu ra">Output layer</h4>
+            <p data-vi="Xây tòa nhà mới, lắp thiết bị và bàn giao đúng ngày tiếp nhận.">Build the new wing, install equipment and hand over on the acceptance date.</p>
+          </div>
+        </article>
+        <article class="layer s-item">
+          <span class="layer-tag">PROGRAM</span>
+          <div>
+            <h4 data-vi="Tầng kết quả">Outcome layer</h4>
+            <p data-vi="Tích hợp hệ thống lâm sàng, đào tạo nhân sự và thiết kế lại quy trình — để tăng năng lực tiếp nhận mà không làm giảm an toàn.">Integrate clinical systems, train staff and redesign workflow — so capacity rises without compromising safety.</p>
+          </div>
+        </article>
+        <article class="layer s-item">
+          <span class="layer-tag">PORTFOLIO</span>
+          <div>
+            <h4 data-vi="Tầng lựa chọn">Choice layer</h4>
+            <p data-vi="So sánh mở rộng, telehealth và thay thế thiết bị để chọn tổ hợp mang lại nhiều lợi ích nhất với nguồn vốn hạn chế."><em>Expand, telehealth, or renew equipment?</em> — choose the mix that returns most value under constrained capital.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 DELIVERY -->
+    <section class="knowledge-card" id="delivery" data-title="predictive adaptive delivery waterfall agile hybrid sprints stage gates change control scope baseline" data-title-vi="phương pháp tiếp cận dự báo thích ứng waterfall agile hybrid sprint cổng kiểm soát">
+      <div class="card-head">
+        <div class="card-index">03</div>
+        <div class="card-title">
+          <h2 data-vi="Bàn giao Dự án" data-es="Entrega de Proyectos">Delivering the Project</h2>
+          <p class="card-sub" data-vi="Công việc vật lý mang tính dự báo. Phần mềm mang tính thích ứng. Một chương trình phải là cả hai." data-es="El trabajo físico es predictivo. El software es adaptativo. Un programa debe ser ambos.">Physical work is predictive. Software is adaptive. A single programme has to be both.</p>
+        </div>
+        <span class="badge badge-amber" data-vi="Thực thi" data-es="Ejecución">Execution</span>
+      </div>
+
+      <div class="split-compare">
+        <article class="split-card s-item">
+          <h3><svg class="ico"><use href="#i-doc"/></svg> <span data-vi="Dự báo (Waterfall)">Predictive (Waterfall)</span></h3>
+          <p class="split-for" data-vi="Dùng khi phạm vi ổn định và chi phí thay đổi rất cao.">Used when scope is stable and change is expensive.</p>
+          <div class="flow-inline"><span data-vi="Khởi động">Initiate</span><i>→</i><span data-vi="Lập kế hoạch">Plan</span><i>→</i><span data-vi="Thực thi">Execute</span><i>→</i><span data-vi="Kiểm soát &amp; chốt">Control &amp; close</span></div>
+          <p data-vi="Đóng băng đường cơ sở sớm. Mỗi thay đổi đi qua hội đồng kiểm soát thay đổi — kỷ luật này bảo vệ ngân sách và tiến độ.">Freeze the baseline early. Every change passes a change control board — that discipline protects budget and schedule.</p>
+        </article>
+        <article class="split-card s-item">
+          <h3><svg class="ico"><use href="#i-robot"/></svg> <span data-vi="Thích ứng (Agile)">Adaptive (Agile)</span></h3>
+          <p class="split-for" data-vi="Dùng khi yêu cầu chưa rõ và học hỏi nhanh quan trọng hơn dự báo.">Used when requirements are unclear and fast learning beats forecasting.</p>
+          <div class="flow-inline"><span>Sprint</span><i>→</i><span data-vi="Đánh giá">Review</span><i>→</i><span data-vi="Phản hồi">Feedback</span><i>→</i><span data-vi="Điều chỉnh">Adapt</span></div>
+          <p data-vi="Chu kỳ ngắn giao giá trị, thu phản hồi và sắp xếp lại công việc tồn đọng — không cần chờ đến cuối dự án mới biết mình sai.">Short cycles ship value, collect feedback and re-prioritise the backlog — no waiting until the end to discover the mistake.</p>
+        </article>
+      </div>
+
+      <h3 class="sub-head" data-vi="Vòng đời bàn giao bốn pha">The four-phase delivery lifecycle</h3>
+      <div class="phase-grid">
+        <article class="phase s-item">
+          <div class="phase-top"><span class="phase-num">1</span><span class="phase-line"></span></div>
+          <h4 data-vi="Khởi động &amp; Đồng thuận">Initiate &amp; Align</h4>
+          <p class="phase-goal" data-vi="Xác định dự án giải quyết vấn đề gì và ai chịu trách nhiệm về lợi ích.">Define what the project solves and who owns the benefit.</p>
+          <p data-vi="&lt;strong&gt;Trọng tâm PM:&lt;/strong&gt; dung hòa nhà tài trợ muốn ROI với đội ngũ muốn rõ ràng và người dùng muốn tối thiểu gián đoạn."><strong>PM focus:</strong> reconcile a sponsor chasing ROI, a team needing clarity and users wanting minimal disruption.</p>
+          <p class="phase-eg" data-vi="&lt;strong&gt;Ví dụ:&lt;/strong&gt; điều lệ dự án được ký cùng bản đồ lợi ích."><strong>Example:</strong> a signed charter paired with a benefits map.</p>
+        </article>
+        <article class="phase s-item">
+          <div class="phase-top"><span class="phase-num">2</span><span class="phase-line"></span></div>
+          <h4 data-vi="Lập kế hoạch &amp; Đường cơ sở">Plan &amp; Baseline</h4>
+          <p class="phase-goal" data-vi="Biến mục tiêu thành phạm vi, tiến độ, ngân sách và tiêu chí chất lượng có thể đo.">Turn intent into measurable scope, schedule, budget and quality criteria.</p>
+          <p data-vi="&lt;strong&gt;Trọng tâm PM:&lt;/strong&gt; WBS tách công việc đến mức có thể ước lượng; rủi ro được định lượng thay vì chỉ được liệt kê."><strong>PM focus:</strong> decompose the WBS to estimable units; quantify risks instead of merely listing them.</p>
+          <p class="phase-eg" data-vi="&lt;strong&gt;Ví dụ:&lt;/strong&gt; chạy Monte Carlo để kiểm tra đường cơ sở có thực tế không."><strong>Example:</strong> a Monte Carlo run to test whether the baseline is credible.</p>
+        </article>
+        <article class="phase s-item">
+          <div class="phase-top"><span class="phase-num">3</span><span class="phase-line"></span></div>
+          <h4 data-vi="Thực thi &amp; Bàn giao">Execute &amp; Deliver</h4>
+          <p class="phase-goal" data-vi="Tạo đầu ra theo kế hoạch, quản lý nhà cung cấp và giữ đội ngũ cùng nhịp.">Produce the deliverables, manage vendors and keep the team aligned.</p>
+          <p data-vi="&lt;strong&gt;Trọng tâm PM:&lt;/strong&gt; kiểm soát thay đổi tích hợp — một thay đổi nhỏ ở phạm vi thường kéo theo chi phí và tiến độ."><strong>PM focus:</strong> integrated change control — a small scope tweak usually drags cost and schedule with it.</p>
+          <p class="phase-eg" data-vi="&lt;strong&gt;Ví dụ:&lt;/strong&gt; cập nhật báo cáo trạng thái và dự báo EVM mỗi tuần."><strong>Example:</strong> weekly status reporting with EVM forecasts.</p>
+        </article>
+        <article class="phase s-item">
+          <div class="phase-top"><span class="phase-num">4</span><span class="phase-line"></span></div>
+          <h4 data-vi="Nghiệm thu &amp; Chuyển giao">Validate &amp; Transition</h4>
+          <p class="phase-goal" data-vi="Đưa đầu ra vào vận hành và trao quyền sở hữu cho bên hưởng lợi.">Put the output into operation and transfer ownership to the benefit owner.</p>
+          <p data-vi="&lt;strong&gt;Trọng tâm PM:&lt;/strong&gt; nghiệm thu chính thức, quản lý thay đổi hành vi và đo lường mức độ áp dụng."><strong>PM focus:</strong> formal acceptance, behaviour change management and adoption measurement.</p>
+          <p class="phase-eg" data-vi="&lt;strong&gt;Mốc chính:&lt;/strong&gt; nghiệm thu, bàn giao và rà soát lợi ích sau 3 tháng."><strong>Milestones:</strong> acceptance, handover and a three-month benefits review.</p>
+        </article>
+      </div>
+
+      <div class="milestone-pair">
+        <div class="milestone s-item">
+          <span class="mono-label">GATE</span>
+          <h4 data-vi="Rà soát cổng giai đoạn">Stage Gate Review</h4>
+          <p data-vi="Điểm quyết định chính thức: tiếp tục, sửa đổi, tạm dừng hay hủy — dựa trên bằng chứng, không phải thói quen lịch trình.">A formal decision point: continue, revise, pause or cancel — on evidence, not calendar habit.</p>
+        </div>
+        <div class="milestone s-item">
+          <span class="mono-label">RELEASE</span>
+          <h4 data-vi="Phát hành &amp; Áp dụng">Release &amp; Adoption</h4>
+          <p data-vi="Sản phẩm chỉ tạo giá trị khi người dùng thực sự dùng nó. Đo lường mức độ áp dụng, không chỉ ngày bàn giao.">An output only creates value when people actually use it. Measure adoption, not just the handover date.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-head" data-vi="Đánh đổi trọng yếu">Critical trade-offs</h3>
+      <div class="table-wrap s-item">
+        <table class="data-table">
+          <thead>
+            <tr><th scope="col" data-vi="Rủi ro">Risk</th><th scope="col" data-vi="Nguy cơ">The danger</th><th scope="col" data-vi="Biện pháp">Mitigation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" data-vi="Phình phạm vi">Scope creep</th>
+              <td data-vi="Yêu cầu mới lẻ tẻ cộng dồn thành một dự án khác nhưng vẫn dùng ngân sách cũ.">Small requests accumulate into a different project funded by the old budget.</td>
+              <td data-vi="&lt;strong&gt;Kiểm soát cổng:&lt;/strong&gt; mọi thay đổi phải có đánh giá tác động và phê duyệt của hội đồng thay đổi."><strong>Strict gatekeeping:</strong> every change carries an impact assessment and board approval.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-vi="Lợi ích bị bào mòn">Benefit decay</th>
+              <td data-vi="Dự án bàn giao đúng hạn nhưng không ai đo lường kết quả kinh doanh.">Delivered on time, but nobody measures the business outcome.</td>
+              <td data-vi="&lt;strong&gt;Bản đồ lợi ích:&lt;/strong&gt; gắn chỉ số cho từng lợi ích và giao cho một chủ sở hữu cụ thể."><strong>Benefits map:</strong> assign a metric and a named owner to every claimed benefit.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-vi="Làm lại do yêu cầu yếu">Rework from weak requirements</th>
+              <td data-vi="Xây đúng bản vẽ sai, rồi sửa khi người dùng cuối cùng cũng lên tiếng.">Build exactly to the wrong specification, then fix it when users finally speak.</td>
+              <td data-vi="&lt;strong&gt;Phản hồi sớm:&lt;/strong&gt; nguyên mẫu và review định kỳ trước khi khóa thiết kế."><strong>Early feedback:</strong> prototypes and recurring reviews before design freeze.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 04 PM BODY OF KNOWLEDGE -->
+    <section class="knowledge-card" id="automation" data-title="PMBOK knowledge areas process groups artifacts charter WBS schedule baseline cost baseline risk register RACI change log benefits map" data-title-vi="PMBOK lĩnh vực tri thức tài liệu điều lệ WBS cơ sở tiến độ sổ rủi ro nhật ký thay đổi">
+      <div class="card-head">
+        <div class="card-index">04</div>
+        <div class="card-title">
+          <h2 data-vi="Hệ tri thức Quản lý Dự án" data-es="Cuerpo de Conocimiento de Gestión de Proyectos">The PM Body of Knowledge</h2>
+          <p class="card-sub" data-vi="Mười lĩnh vực tri thức, năm nhóm quy trình và một tập tài liệu kiểm soát — bốn trục chạy song song." data-es="Diez áreas de conocimiento, cinco grupos de procesos y un conjunto de artefactos de control.">Ten knowledge areas, five process groups and a controlled set of artifacts — running in parallel.</p>
+        </div>
+        <span class="badge" data-vi="Tiêu chuẩn" data-es="Estándares">Standards</span>
+      </div>
+
+      <p class="panel-note" data-vi="Bản đồ của PM. Nếu không có trên đường cơ sở thì không nằm trong phạm vi.">The PM's map. If it is not on the baseline, it is not in scope.</p>
+      <div class="doc-grid">
+        <article class="doc-item s-item">
+          <h3 data-vi="Điều lệ dự án">Project Charter</h3>
+          <p class="doc-full" data-vi="Quyền hạn được cấp">Authority conferred</p>
+          <p data-vi="Văn bản chính thức khởi động dự án và trao cho PM quyền sử dụng nguồn lực.">Formally authorises the project and gives the PM authority to apply resources.</p>
+        </article>
+        <article class="doc-item s-item">
+          <h3>WBS</h3>
+          <p class="doc-full" data-vi="Phạm vi được cấu trúc">Scope structured</p>
+          <p data-vi="Phân rã phạm vi tới gói công việc có thể ước lượng, giao và kiểm soát.">Decomposes scope into work packages that can be estimated, assigned and controlled.</p>
+        </article>
+        <article class="doc-item s-item">
+          <h3 data-vi="Cơ sở tiến độ">Schedule Baseline</h3>
+          <p class="doc-full" data-vi="Thời gian được phê duyệt">Approved time</p>
+          <p data-vi="Phiên bản tiến độ được phê duyệt — chỉ thay đổi qua kiểm soát thay đổi tích hợp.">The approved schedule version — changed only through integrated change control.</p>
+        </article>
+        <article class="doc-item s-item">
+          <h3 data-vi="Cơ sở chi phí">Cost Baseline</h3>
+          <p class="doc-full" data-vi="Ngân sách theo thời gian">Time-phased budget</p>
+          <p data-vi="Ngân sách phân bổ theo thời gian, nền tảng để đo sai lệch bằng EVM.">The time-phased budget that makes variance measurable through EVM.</p>
+        </article>
+        <article class="doc-item s-item">
+          <h3 data-vi="Sổ rủi ro">Risk Register</h3>
+          <p class="doc-full" data-vi="Bất định có chủ nhân">Uncertainty with owners</p>
+          <p data-vi="Rủi ro, xác suất, tác động, người chịu trách nhiệm và phương án ứng phó.">Risks with probability, impact, owners and agreed responses.</p>
+        </article>
+        <article class="doc-item s-item">
+          <h3 data-vi="RACI &amp; Bản đồ bên liên quan">RACI &amp; Stakeholder Map</h3>
+          <p class="doc-full" data-vi="Trách nhiệm rõ ràng">Clear accountability</p>
+          <p data-vi="Ai chịu trách nhiệm, ai chịu trách cuối, ai được tham vấn và ai cần được thông báo.">Who is responsible, accountable, consulted and kept informed.</p>
+        </article>
+        <article class="doc-item s-item">
+          <h3 data-vi="Danh mục chất lượng">Quality Checklist</h3>
+          <p class="doc-full" data-vi="Tiêu chí chấp nhận">Acceptance criteria</p>
+          <p data-vi="Định nghĩa &quot;xong&quot; bằng tiêu chí có thể kiểm chứng, không phải cảm giác.">Defines &quot;done&quot; with verifiable criteria rather than intuition.</p>
+        </article>
+        <article class="doc-item s-item">
+          <h3 data-vi="Nhật ký thay đổi">Change Log</h3>
+          <p class="doc-full" data-vi="Lịch sử quyết định">Decision history</p>
+          <p data-vi="Ghi lại mọi yêu cầu thay đổi, quyết định và tác động để tránh tranh cãi về sau.">Records every change request, decision and impact so later arguments have evidence.</p>
+        </article>
+      </div>
+
+      <h3 class="sub-head" data-vi="Mười lĩnh vực tri thức">The ten knowledge areas</h3>
+      <div class="pillar-grid">
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-tree"/></svg></span><h3 data-vi="Tích hợp">Integration</h3><p data-vi="Điều phối các quy trình và ra quyết định tổng thể.">Coordinates the processes and holds the whole together.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-doc"/></svg></span><h3 data-vi="Phạm vi">Scope</h3><p data-vi="Đảm bảo đúng công việc — không thiếu, không thừa.">Ensures exactly the right work — nothing missing, nothing extra.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-chart"/></svg></span><h3 data-vi="Tiến độ">Schedule</h3><p data-vi="Xây và kiểm soát dòng thời gian thực tế.">Builds and controls a credible timeline.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-money"/></svg></span><h3 data-vi="Chi phí">Cost</h3><p data-vi="Ước lượng, ngân sách và kiểm soát giá trị đã cam kết.">Estimates, budgets and controls committed value.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-check"/></svg></span><h3 data-vi="Chất lượng">Quality</h3><p data-vi="Đáp ứng tiêu chuẩn và kỳ vọng của bên nhận.">Meets standards and the expectations of the receiver.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-cap"/></svg></span><h3 data-vi="Nguồn lực">Resource</h3><p data-vi="Tổ chức, phòng ban và thiết bị đúng chỗ, đúng lúc.">Organises people and equipment at the right place and time.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-globe"/></svg></span><h3 data-vi="Truyền thông">Communications</h3><p data-vi="Đúng thông tin, đúng người, đúng thời điểm.">The right information, to the right people, at the right time.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-warn"/></svg></span><h3 data-vi="Rủi ro">Risk</h3><p data-vi="Biến bất định thành quyết định có chủ đích.">Turns uncertainty into deliberate decisions.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-link"/></svg></span><h3 data-vi="Mua sắm">Procurement</h3><p data-vi="Mua đúng thứ, đúng nhà cung cấp, đúng điều khoản.">Buy the right thing, from the right vendor, on the right terms.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-net"/></svg></span><h3 data-vi="Bên liên quan">Stakeholders</h3><p data-vi="Hiểu, tham gia và dung hòa kỳ vọng.">Understand, engage and reconcile expectations.</p></article>
+      </div>
+
+      <div class="sequence-strip">
+        <span class="seq-label" data-vi="Kiểm soát thay đổi tích hợp">Integrated change control</span>
+        <div class="seq-flow">
+          <span class="seq" data-vi="Xác định">Identify</span><i>→</i>
+          <span class="seq" data-vi="Đánh giá tác động">Assess impact</span><i>→</i>
+          <span class="seq" data-vi="Phê duyệt">Approve</span><i>→</i>
+          <span class="seq" data-vi="Cập nhật cơ sở">Update baseline</span><i>→</i>
+          <span class="seq" data-vi="Thông báo">Communicate</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 CAREER -->
+    <section class="knowledge-card" id="career" data-title="career roadmap certification PMP PMI-ACP PRINCE2 Scrum PgMP PfMP PMI-RMP horizons skills" data-title-vi="lộ trình sự nghiệp chứng chỉ PMP PMI-ACP PRINCE2 Scrum PgMP PfMP">
+      <div class="card-head">
+        <div class="card-index">05</div>
+        <div class="card-title">
+          <h2 data-vi="Xây dựng Năng lực" data-es="Construyendo la Capacidad">Building the Capability</h2>
+          <p class="card-sub" data-vi="Ba chặng từ đọc điều lệ đến quản trị danh mục." data-es="Tres horizontes, desde el acta hasta la gobernanza de portafolio.">Three horizons from reading a charter to governing a portfolio.</p>
+        </div>
+        <span class="badge badge-cyan" data-vi="Lộ trình" data-es="Hoja de Ruta">Roadmap</span>
+      </div>
+
+      <div class="roadmap">
+        <article class="road-step s-item">
+          <div class="road-marker"><span>01</span></div>
+          <div class="road-body">
+            <p class="road-when" data-vi="Tháng 0–12">Months 0–12</p>
+            <h3 data-vi="Nền tảng Quản lý Dự án">Project Management Foundations</h3>
+            <p data-vi="Học vòng đời, đọc tài liệu điều khiển và thực hành trên một dự án có người hướng dẫn. Theo sát một dự án từ lúc khởi động đến lúc bàn giao.">Learn the lifecycle, read the controlling documents and practise on a supervised project. Follow one project from kickoff through closeout.</p>
+            <div class="cred-row">
+              <span class="cred"><svg class="ico"><use href="#i-shield"/></svg> <span data-vi="Lộ trình PMP">PMP track</span></span>
+              <span class="cred"><svg class="ico"><use href="#i-doc"/></svg> PMBOK &amp; <span data-vi="Tiêu chuẩn">The Standard</span></span>
+            </div>
+          </div>
+        </article>
+        <article class="road-step s-item">
+          <div class="road-marker"><span>02</span></div>
+          <div class="road-body">
+            <p class="road-when" data-vi="Năm 1–3">Years 1–3</p>
+            <h3 data-vi="Lãnh đạo Bàn giao">Delivery Leadership</h3>
+            <p data-vi="Chịu trách nhiệm một dòng công việc, chủ trì hội đồng thay đổi, quản lý nhà cung cấp và các bên liên quan khó tính.">Own a workstream, chair a change board, manage vendors and difficult stakeholders.</p>
+            <div class="cred-row">
+              <span class="cred"><svg class="ico"><use href="#i-shield"/></svg> PMI-ACP</span>
+              <span class="cred"><svg class="ico"><use href="#i-doc"/></svg> PRINCE2 Practitioner</span>
+              <span class="cred"><svg class="ico"><use href="#i-cap"/></svg> Scrum Master</span>
+            </div>
+          </div>
+        </article>
+        <article class="road-step s-item">
+          <div class="road-marker"><span>03</span></div>
+          <div class="road-body">
+            <p class="road-when" data-vi="Năm 3+">Years 3+</p>
+            <h3 data-vi="Chương trình &amp; Danh mục">Programme &amp; Portfolio</h3>
+            <p data-vi="Dẫn dắt phụ thuộc liên dự án, hiện thực hóa lợi ích và quản trị ở cấp hội đồng.">Lead cross-project dependencies, benefits realisation and board-level governance.</p>
+            <div class="cred-row">
+              <span class="cred"><svg class="ico"><use href="#i-shield"/></svg> PgMP</span>
+              <span class="cred"><svg class="ico"><use href="#i-globe"/></svg> PfMP</span>
+              <span class="cred"><svg class="ico"><use href="#i-warn"/></svg> PMI-RMP</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="note-strip">
+        <svg class="ico"><use href="#i-net"/></svg>
+        <p data-vi="&lt;strong&gt;Kinh nghiệm thực địa hơn chứng chỉ:&lt;/strong&gt; hãy xin chủ trì một hội đồng thay đổi, ngồi qua một đợt nghiệm thu căng thẳng và điều phối một buổi rà soát bên liên quan. Đó là nơi phối hợp liên chức năng thực sự được học."><strong>Field experience beats coursework:</strong> volunteer to chair a change board, sit through a tense acceptance window and facilitate a stakeholder review. That is where cross-functional coordination is actually learned.</p>
+      </div>
+    </section>
+
+    <!-- 06 PROGRAM STRATEGY -->
+    <section class="knowledge-card" id="mba-strategy" data-title="program strategy benefits realization governance business case funding stakeholder value transformation executive PMO" data-title-vi="chiến lược chương trình hiện thực hóa lợi ích quản trị trường hợp kinh doanh tài trợ giá trị bên liên quan">
+      <div class="card-head">
+        <div class="card-index">06</div>
+        <div class="card-title">
+          <h2 data-vi="Chiến lược Chương trình &amp; Lợi ích" data-es="Estrategia de Programas y Beneficios">Program Strategy &amp; Benefits</h2>
+          <p class="card-sub" data-vi="Lý thuyết quản trị chung bị gãy khi phải điều phối nhiều dự án cùng lúc. Đây là phiên bản hướng tới chương trình." data-es="La teoría general de gestión se rompe al coordinar varios proyectos a la vez. Esta es la versión orientada a programas.">General management theory breaks when several projects must move together. This is the program-facing version.</p>
+        </div>
+        <span class="badge" data-vi="Cấp điều hành" data-es="Nivel Ejecutivo">Executive Level</span>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-tree"/></svg></span><h3 data-vi="Liên kết Chiến lược">Strategic Alignment</h3><p data-vi="Mỗi chương trình phải truy được về một mục tiêu doanh nghiệp rõ ràng.">Every programme traces back to a stated business objective.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-chart"/></svg></span><h3 data-vi="Hiện thực hóa Lợi ích">Benefits Realisation</h3><p data-vi="Lợi ích được đặt tên, đo lường và giao cho chủ sở hữu trước khi bắt đầu.">Benefits are named, measured and owned before work begins.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-shield"/></svg></span><h3 data-vi="Quản trị Chương trình">Program Governance</h3><p data-vi="Quyền ra quyết định, cổng giai đoạn và leo thang được định nghĩa rõ ràng.">Decision rights, stage gates and escalation paths are explicit.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-money"/></svg></span><h3 data-vi="Trường hợp Kinh doanh &amp; Vốn">Business Case &amp; Funding</h3><p data-vi="Khoản đầu tư được biện minh bằng dòng giá trị, không phải bằng sự hiện diện của nó.">Investment justified by a value stream, not by its mere existence.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-net"/></svg></span><h3 data-vi="Giá trị Bên liên quan">Stakeholder Value</h3><p data-vi="Đối chiếu kỳ vọng của nhà tài trợ, cơ quan quản lý và người dùng cuối.">Reconcile sponsor, regulator and end-user expectations.</p></article>
+        <article class="pillar s-item"><span class="pillar-ico"><svg class="ico"><use href="#i-cap"/></svg></span><h3 data-vi="Thay đổi &amp; Áp dụng">Change &amp; Adoption</h3><p data-vi="Chuyển giao kỹ năng và hành vi, không chỉ chuyển giao đầu ra.">Transfer skills and behaviour, not just deliverables.</p></article>
+      </div>
+
+      <h3 class="sub-head" data-vi="Mẫu hình chương trình">Program archetypes</h3>
+      <div class="table-wrap s-item">
+        <table class="data-table">
+          <thead>
+            <tr><th scope="col" data-vi="Loại chương trình">Program type</th><th scope="col" data-vi="Phạm vi điển hình">Typical remit</th><th scope="col" data-vi="Lợi thế chiến lược">Strategic advantage</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" data-vi="Chuyển đổi">Transformation</th><td data-vi="Tái cấu trúc quy trình, hệ thống và vai trò trên quy mô lớn.">Reshape process, systems and roles at enterprise scale.</td><td data-vi="Thay đổi hành vi được quản trị như một phần của bàn giao.">Behaviour change governed as part of delivery.</td></tr>
+            <tr><th scope="row" data-vi="Hạ tầng">Infrastructure</th><td data-vi="Nhiều gói xây lắp và công nghệ phải khớp tiến độ.">Multiple construction and technology packages in sync.</td><td data-vi="Quản lý giao diện và cổng vốn tập trung.">Centralised interface control and capital gates.</td></tr>
+            <tr><th scope="row" data-vi="Tuân thủ">Regulatory</th><td data-vi="Đáp ứng chuẩn mới trong một khung thời gian cố định.">Meet new standards inside a fixed deadline.</td><td data-vi="Bằng chứng tuân thủ được tích lũy sớm, không làm vào phút chót.">Compliance evidence built early, not at the last minute.</td></tr>
+            <tr><th scope="row" data-vi="Áp dụng số">Digital adoption</th><td data-vi="Triển khai nền tảng cùng đào tạo và thay đổi quy trình.">Roll out platforms with training and process change.</td><td data-vi="Đo lường mức sử dụng thực tế thay vì chỉ ngày go-live.">Measures real usage instead of the go-live date.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="note-quiet" data-vi="&lt;strong&gt;Đi sâu hơn:&lt;/strong&gt; chương trình học đầy đủ — các học phần, ma trận quy trình, lộ trình PMP, bộ công cụ tài chính và khung nghiên cứu — nằm trong mục PM × Quản lý Chương trình."><strong>Go deeper:</strong> the full programme — coursework, the process matrix, the PMP track, the finance toolkit and the research framework — lives in the PM × Program Management section. <a href="MBAPM/index.html">Open the programme →</a></p>
+
+      <h3 class="sub-head" data-vi="Kết quả sự nghiệp">Career outcomes</h3>
+      <ul class="role-list">
+        <li data-vi="&lt;strong&gt;Giám đốc Chương trình&lt;/strong&gt; — sở hữu lợi ích, phụ thuộc và quản trị liên dự án."><strong>Program Director</strong> — owns benefits, dependencies and cross-project governance.</li>
+        <li data-vi="&lt;strong&gt;Trưởng PMO&lt;/strong&gt; — chuẩn hóa thực thi và báo cáo cho hội đồng quản trị."><strong>PMO Lead</strong> — standardises delivery and reports to the board.</li>
+        <li data-vi="&lt;strong&gt;Quản lý Danh mục&lt;/strong&gt; — cân bằng đầu tư, năng lực và rủi ro chiến lược."><strong>Portfolio Manager</strong> — balances investment, capacity and strategic risk.</li>
+        <li data-vi="&lt;strong&gt;Chuyên gia Chuyển đổi&lt;/strong&gt; — thiết kế lộ trình từ chiến lược tới áp dụng."><strong>Transformation Consultant</strong> — designs the path from strategy to adoption.</li>
+      </ul>
+
+      <div class="cred-strip">
+        <span class="cred-strip-label" data-vi="Chứng chỉ nên kết hợp">Credentials to pair</span>
+        <span class="cred"><svg class="ico"><use href="#i-shield"/></svg> PMP</span>
+        <span class="cred"><svg class="ico"><use href="#i-gear"/></svg> PgMP</span>
+        <span class="cred"><svg class="ico"><use href="#i-globe"/></svg> PfMP</span>
+        <span class="cred"><svg class="ico"><use href="#i-robot"/></svg> PMI-ACP</span>
+      </div>
+    </section>
+
+    <!-- 07 RISK -->
+    <section class="knowledge-card" id="risk-management" data-title="risk matrix stage gates business case benefits review Monte Carlo P80 bow tie EMV risk register escalation governance" data-title-vi="ma trận rủi ro cổng giai đoạn trường hợp kinh doanh Monte Carlo P80 bow tie EMV leo thang">
+      <div class="card-head">
+        <div class="card-index">07</div>
+        <div class="card-title">
+          <h2 data-vi="Ma trận Rủi ro Chương trình" data-es="Matriz de Riesgo de Programas">Program Risk Matrix</h2>
+          <p class="card-sub" data-vi="Nhiều dự án, kỳ vọng cao, nguồn lực tranh chấp. Một rủi ro không được xử lý có thể hủy toàn bộ chương trình." data-es="Muchos proyectos, expectativas altas, recursos disputados. Un riesgo sin tratar puede cancelar el programa.">Many projects, high expectations, contested resources. One unmanaged risk can cancel the whole programme.</p>
+        </div>
+        <span class="badge badge-red" data-vi="Rủi ro cao" data-es="Alta Exposición">High Exposure</span>
+      </div>
+
+      <h3 class="sub-head tight" data-vi="Dòng cổng quản trị">Governance gate flow</h3>
+      <div class="gate-flow">
+        <article class="gate s-item">
+          <div class="gate-num">01</div>
+          <div class="gate-body">
+            <h4 data-vi="Trường hợp kinh doanh">Business case</h4>
+            <p data-vi="Lợi ích được định lượng và kiểm tra áp lực trước khi cam kết vốn.">Benefits quantified and stress-tested before capital is committed.</p>
+          </div>
+        </article>
+        <div class="gate-arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></div>
+        <article class="gate s-item">
+          <div class="gate-num">02</div>
+          <div class="gate-body">
+            <h4 data-vi="Định nghĩa chương trình">Programme definition</h4>
+            <p data-vi="Phụ thuộc giữa các thành phần được lập bản đồ; ranh giới trách nhiệm được chốt.">Component dependencies mapped; decision rights fixed.</p>
+          </div>
+        </article>
+        <div class="gate-arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></div>
+        <article class="gate s-item">
+          <div class="gate-num">03</div>
+          <div class="gate-body">
+            <h4 data-vi="Bàn giao">Delivery</h4>
+            <p data-vi="Cổng định kỳ đo tiến độ, chất lượng và mức tiêu thụ ngân sách.">Periodic gates measure progress, quality and budget burn.</p>
+          </div>
+        </article>
+        <div class="gate-arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></div>
+        <article class="gate s-item">
+          <div class="gate-num">04</div>
+          <div class="gate-body">
+            <h4 data-vi="Rà soát lợi ích">Benefits review</h4>
+            <p data-vi="Sau khi bàn giao: lợi ích có xuất hiện không, và có cần điều chỉnh danh mục không?">After handover: did benefits appear, and should the portfolio change?</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="risk-toolbar">
+        <h3 class="sub-head tight" data-vi="Điểm yếu &amp; biện pháp">Vulnerability &amp; mitigation</h3>
+        <div class="filter-chips" id="riskFilters" role="group" aria-label="Filter risks by category" data-vi-aria="Lọc rủi ro theo nhóm">
+          <button class="chip is-active" type="button" data-filter="all" data-vi="Tất cả">All</button>
+          <button class="chip" type="button" data-filter="financial" data-vi="Tài chính">Financial</button>
+          <button class="chip" type="button" data-filter="schedule" data-vi="Tiến độ">Schedule</button>
+          <button class="chip" type="button" data-filter="delivery" data-vi="Bàn giao">Delivery</button>
+          <button class="chip" type="button" data-filter="governance" data-vi="Quản trị">Governance</button>
+        </div>
+      </div>
+
+      <div class="risk-grid" id="riskGrid">
+        <article class="risk-card s-item" data-cat="financial">
+          <div class="risk-top"><span class="risk-label financial" data-vi="Tài chính">Financial</span><span class="severity" title="Severity: critical"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <h4 data-vi="Vượt ngân sách âm thầm">Quiet budget overrun</h4>
+          <p data-vi="Từng gói đều &quot;nằm trong kế hoạch&quot;, nhưng tổng chương trình vượt 20% vì chi phí chung tăng dần.">Every package is &quot;on plan&quot;, yet the programme runs 20% over because shared costs creep upward.</p>
+          <div class="mitigation" data-vi="&lt;strong&gt;Kiểm soát&lt;/strong&gt; dự báo EVM ở cấp chương trình và dự trữ quản trị do PMO nắm giữ."><strong>Control</strong> programme-level EVM forecasts and a management reserve held by the PMO.</div>
+        </article>
+        <article class="risk-card s-item" data-cat="schedule">
+          <div class="risk-top"><span class="risk-label financial" data-vi="Tiến độ">Schedule</span><span class="severity" title="Severity: critical"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <h4 data-vi="Sụp đổ phụ thuộc">Dependency cascade</h4>
+          <p data-vi="Một thành phần trễ ba tuần kéo theo sáu gói khác dù hợp đồng của họ vẫn đúng hạn.">One component slips three weeks and drags six others although their own contracts are on time.</p>
+          <div class="mitigation" data-vi="&lt;strong&gt;Kiểm soát&lt;/strong&gt; bản đồ phụ thuộc sống, đệm thời gian có chủ đích và cảnh báo sớm theo ngưỡng."><strong>Control</strong> a live dependency map, deliberate schedule buffers and threshold-based early warnings.</div>
+        </article>
+        <article class="risk-card s-item" data-cat="delivery">
+          <div class="risk-top"><span class="risk-label financial" data-vi="Bàn giao">Delivery</span><span class="severity" title="Severity: high"><i></i><i></i><i></i><i></i></span></div>
+          <h4 data-vi="Áp dụng bằng không">Zero adoption</h4>
+          <p data-vi="Hệ thống chạy ổn định nhưng người dùng quay lại cách cũ vì quy trình không thay đổi.">The system runs smoothly but users revert to old habits because the process never changed.</p>
+          <div class="mitigation" data-vi="&lt;strong&gt;Kiểm soát&lt;/strong&gt; đo lường mức sử dụng thực tế, đào tạo theo vai trò và giao lợi ích cho quản lý tuyến."><strong>Control</strong> measure actual usage, train by role and assign benefits to line managers.</div>
+        </article>
+        <article class="risk-card s-item" data-cat="governance">
+          <div class="risk-top"><span class="risk-label financial" data-vi="Quản trị">Governance</span><span class="severity" title="Severity: critical"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <h4 data-vi="Quyền ra quyết định mơ hồ">Ambiguous decision rights</h4>
+          <p data-vi="Ba hội đồng cùng phê duyệt một thay đổi, không ai chịu trách nhiệm khi nó sai.">Three boards approve the same change and nobody owns the consequence.</p>
+          <div class="mitigation" data-vi="&lt;strong&gt;Kiểm soát&lt;/strong&gt; ma trận RACI ở cấp chương trình, ngưỡng leo thang rõ ràng và biên bản quyết định."><strong>Control</strong> a programme-level RACI, explicit escalation thresholds and decision records.</div>
+        </article>
+        <article class="risk-card s-item" data-cat="financial">
+          <div class="risk-top"><span class="risk-label financial" data-vi="Tài chính">Financial</span><span class="severity" title="Severity: high"><i></i><i></i><i></i><i></i></span></div>
+          <h4 data-vi="Lợi ích ảo">Phantom benefits</h4>
+          <p data-vi="Lợi ích được ghi nhận trên giấy nhưng không có cơ sở dữ liệu để chứng minh.">Benefits claimed on paper with no data source to verify them.</p>
+          <div class="mitigation" data-vi="&lt;strong&gt;Kiểm soát&lt;/strong&gt; mỗi lợi ích có đơn vị đo, đường cơ sở, ngày đo và người chịu trách nhiệm."><strong>Control</strong> every benefit has a metric, baseline, measurement date and owner.</div>
+        </article>
+        <article class="risk-card s-item" data-cat="schedule">
+          <div class="risk-top"><span class="risk-label financial" data-vi="Tiến độ">Schedule</span><span class="severity" title="Severity: medium"><i></i><i></i><i></i></span></div>
+          <h4 data-vi="Ước lượng lạc quan">Optimistic estimating</h4>
+          <p data-vi="Ước lượng được lập từ ngày tốt nhất, không phải từ phân phối thực tế.">Estimates built from the best day rather than a realistic distribution.</p>
+          <div class="mitigation" data-vi="&lt;strong&gt;Kiểm soát&lt;/strong&gt; tham chiếu dữ liệu lịch sử và dùng P80 làm mốc cam kết."><strong>Control</strong> reference historical data and commit against P80, not the mean.</div>
+        </article>
+      </div>
+
+      <div class="analytics-pair">
+        <article class="analytics-card s-item">
+          <h3><svg class="ico"><use href="#i-chart"/></svg> <span data-vi="QSRA — đừng đoán">QSRA — stop guessing</span></h3>
+          <p data-vi="Phân tích Rủi ro Tiến độ &amp; Chi phí Định lượng chạy mô phỏng Monte Carlo trên tiến độ và mô hình chi phí tích hợp. Kết quả là một phân phối, không phải một ngày duy nhất.">Quantitative Schedule &amp; Cost Risk Analysis runs Monte Carlo simulation over the integrated schedule and cost model. The output is a distribution, not a single date.</p>
+          <div class="p-bars" aria-hidden="true">
+            <div class="p-row"><span>P10</span><div class="bar"><i style="width:38%"></i></div><span class="p-val">Q2 2029</span></div>
+            <div class="p-row"><span>P50</span><div class="bar"><i style="width:58%"></i></div><span class="p-val">Q3 2029</span></div>
+            <div class="p-row is-key"><span>P80</span><div class="bar"><i style="width:78%"></i></div><span class="p-val">Q4 2029</span></div>
+            <div class="p-row"><span>P90</span><div class="bar"><i style="width:92%"></i></div><span class="p-val">Q1 2030</span></div>
+          </div>
+          <p class="analytics-note" data-vi="Cam kết bằng ngôn ngữ xác suất: &lt;em&gt;80% khả năng hoàn thành trước Q4/2029.&lt;/em&gt;">Commit in probabilistic language: <em>80% confidence of finishing by Q4 2029.</em></p>
+        </article>
+        <article class="analytics-card s-item">
+          <h3><svg class="ico"><use href="#i-shield"/></svg> <span data-vi="Mô hình Bow-Tie">Bow-Tie model</span></h3>
+          <p data-vi="Ánh xạ nguyên nhân tới hậu quả qua một sự kiện đỉnh, tách rào chắn phòng ngừa và biện pháp khắc phục.">Maps causes to consequences through a single top event, separating preventive barriers from recovery measures.</p>
+          <div class="bowtie" aria-hidden="true">
+            <div class="bt-side">
+              <span class="bt-label" data-vi="Mối đe dọa">Threats</span>
+              <span class="bt-node" data-vi="Yêu cầu mơ hồ">Unclear requirements</span>
+              <span class="bt-node" data-vi="Thiếu kỹ năng">Skill gaps</span>
+              <span class="bt-node" data-vi="Nhà cung cấp trễ">Vendor delay</span>
+            </div>
+            <div class="bt-event" data-vi="Sự kiện&lt;br&gt;đỉnh">Top<br>event</div>
+            <div class="bt-side right">
+              <span class="bt-label" data-vi="Hậu quả">Consequences</span>
+              <span class="bt-node" data-vi="Trễ bàn giao">Delivery slip</span>
+              <span class="bt-node" data-vi="Vượt chi phí">Cost overrun</span>
+              <span class="bt-node" data-vi="Mất lợi ích">Benefit loss</span>
+            </div>
+          </div>
+          <p class="analytics-note" data-vi="Rào bên trái ngăn ngừa. Rào bên phải khắc phục. &lt;strong&gt;Kiểm toán cả hai.&lt;/strong&gt;">Barriers on the left prevent. Barriers on the right recover. <strong>Audit both.</strong></p>
+        </article>
+      </div>
+
+      <div class="cred-strip">
+        <span class="cred-strip-label" data-vi="Chứng chỉ rủi ro">Risk credentials</span>
+        <span class="cred"><svg class="ico"><use href="#i-shield"/></svg> PMI-RMP</span>
+        <span class="cred"><svg class="ico"><use href="#i-globe"/></svg> <span data-vi="IRM Quản trị Rủi ro Doanh nghiệp">IRM Enterprise Risk</span></span>
+        <span class="cred"><svg class="ico"><use href="#i-chart"/></svg> AACE CCP</span>
+      </div>
+    </section>
+
+    <!-- 08 REFERENCES -->
+    <section class="knowledge-card" id="references" data-title="references sources PMI PRINCE2 ISO 21500 Agile Alliance Scrum Guide AACE IRM standards" data-title-vi="nguồn tham chiếu PMI PRINCE2 ISO 21500 Agile Alliance Scrum Guide AACE IRM">
+      <div class="card-head">
+        <div class="card-index">08</div>
+        <div class="card-title">
+          <h2 data-vi="Thư viện Tham chiếu" data-es="Biblioteca de Referencia">Reference Library</h2>
+          <p class="card-sub" data-vi="Nguồn gốc chính thức đứng sau các khung và tiêu chuẩn ở trên.">Primary sources behind the frameworks and standards above.</p>
+        </div>
+        <span class="badge" data-vi="Nguồn" data-es="Fuentes">Sources</span>
+      </div>
+
+      <div class="ref-grid">
+        <a class="ref s-item" href="https://www.pmi.org/certifications/project-management-pmp" target="_blank" rel="noopener"><span class="ref-org">PMI</span><span class="ref-title" data-vi="Chuyên gia Quản lý Dự án (PMP)">Project Management Professional (PMP)</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://www.pmi.org/certifications/program-management-professional-pgmp" target="_blank" rel="noopener"><span class="ref-org">PMI</span><span class="ref-title" data-vi="Chuyên gia Quản lý Chương trình (PgMP)">Program Management Professional (PgMP)</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://www.pmi.org/certifications/portfolio-management-professional-pfmp" target="_blank" rel="noopener"><span class="ref-org">PMI</span><span class="ref-title" data-vi="Chuyên gia Quản lý Danh mục (PfMP)">Portfolio Management Professional (PfMP)</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://www.pmi.org/certifications/agile-certified-practitioner" target="_blank" rel="noopener"><span class="ref-org">PMI</span><span class="ref-title" data-vi="Thực hành Agile được chứng nhận (PMI-ACP)">PMI Agile Certified Practitioner</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://www.pmi.org/certifications/risk-management-rmp" target="_blank" rel="noopener"><span class="ref-org">PMI</span><span class="ref-title" data-vi="Chuyên gia Quản lý Rủi ro (PMI-RMP)">Risk Management Professional (RMP)</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://www.axelos.com/certifications/prince2" target="_blank" rel="noopener"><span class="ref-org">AXELOS</span><span class="ref-title" data-vi="PRINCE2 — Quản lý dự án có cấu trúc">PRINCE2 — Structured Project Management</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://www.iso.org/standard/68386.html" target="_blank" rel="noopener"><span class="ref-org">ISO</span><span class="ref-title">ISO 21500 — <span data-vi="Hướng dẫn Quản lý Dự án">Project Management Guidance</span></span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://agilealliance.org/agile101/" target="_blank" rel="noopener"><span class="ref-org">Agile Alliance</span><span class="ref-title" data-vi="Nguyên lý và thực hành Agile">Agile Principles &amp; Practices</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://scrumguides.org/" target="_blank" rel="noopener"><span class="ref-org">Scrum</span><span class="ref-title" data-vi="Hướng dẫn Scrum chính thức">The Scrum Guide</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://web.aacei.org/" target="_blank" rel="noopener"><span class="ref-org">AACE</span><span class="ref-title" data-vi="Thực hành chi phí &amp; tiến độ">Cost &amp; Schedule Practices</span><svg class="ico"><use href="#i-link"/></svg></a>
+        <a class="ref s-item" href="https://www.theirm.org/" target="_blank" rel="noopener"><span class="ref-org">IRM</span><span class="ref-title" data-vi="Quản trị Rủi ro Doanh nghiệp">Enterprise Risk Management</span><svg class="ico"><use href="#i-link"/></svg></a>
+      </div>
+    </section>
+
+    <!-- 09 NETWORK -->
+    <section class="knowledge-card" id="network" data-title="network sister sites knowledge portals geotechnical tennis tai chi henry pham duc probizintel" data-title-vi="mạng lưới cổng tri thức địa kỹ thuật quần vợt thái cực henry phạm đức">
+      <div class="card-head">
+        <div class="card-index">09</div>
+        <div class="card-title">
+          <h2 data-vi="Mạng lưới Tri thức" data-es="La Red de Conocimiento">The Knowledge Network</h2>
+          <p class="card-sub" data-vi="ProPMworld là một nút trong gia đình cổng tri thức của Henry Phạm Đức — mỗi cổng đi sâu vào một lĩnh vực, cùng chung một chuẩn biên tập.">ProPMworld is one node in a family of knowledge portals built by Henry Phạm Đức — each goes deep on a single field, all sharing one editorial standard.</p>
+        </div>
+        <span class="badge" data-vi="Mạng lưới" data-es="Red">Network</span>
+      </div>
+
+      <article class="net-hub s-item">
+        <span class="net-hub-mark"><svg class="ico"><use href="#i-net"/></svg></span>
+        <div class="net-hub-body">
+          <span class="net-org" data-vi="Trung tâm">Network hub</span>
+          <h3>Henry Phạm Đức</h3>
+          <p data-vi="Kỹ thuật, Địa kỹ thuật &amp; Khoa học Chuyển động">Engineering, Geotechnics &amp; Movement Science</p>
+          <a class="net-link" href="https://henryphamduc.github.io/" target="_blank" rel="noopener">henryphamduc.github.io <svg class="ico"><use href="#i-external"/></svg></a>
+        </div>
+      </article>
+
+      <div class="net-grid">
+        <article class="net-card s-item is-current">
+          <span class="net-org" data-vi="Quản lý dự án">Project Management</span>
+          <h3>ProPMworld</h3>
+          <p data-vi="Vòng đời dự án, quản trị chương trình và danh mục, agile, rủi ro và lãnh đạo PM.">Project lifecycle, program and portfolio governance, agile delivery, risk and PM leadership.</p>
+          <span class="net-current" data-vi="Bạn đang ở đây">You are here</span>
+          <a class="net-link" href="https://propmworld.github.io/" target="_blank" rel="noopener">propmworld.github.io <svg class="ico"><use href="#i-external"/></svg></a>
+        </article>
+        <article class="net-card s-item">
+          <span class="net-org" data-vi="Công nghiệp">Industrial</span>
+          <h3>ProBizIntel</h3>
+          <p data-vi="Tự động hóa quá trình, quản lý dự án PAC&amp;I, chiến lược vốn dầu khí và rủi ro siêu dự án.">Process automation, PAC&amp;I project management, oil &amp; gas capital strategy, and mega-project risk.</p>
+          <a class="net-link" href="https://probizintel.github.io/" target="_blank" rel="noopener">probizintel.github.io <svg class="ico"><use href="#i-external"/></svg></a>
+        </article>
+        <article class="net-card s-item">
+          <span class="net-org" data-vi="Địa kỹ thuật">Geotechnics</span>
+          <h3>Geotechnical Instrumentation KB</h3>
+          <p data-vi="Hướng dẫn đo đạc thực địa, nguyên lý thiết bị và tài liệu tham khảo cho kỹ sư.">Field monitoring guides, instrument principles, and reference manuals for engineers.</p>
+          <a class="net-link" href="https://geoinst.github.io/" target="_blank" rel="noopener">geoinst.github.io <svg class="ico"><use href="#i-external"/></svg></a>
+          <a class="net-mirror" href="https://rstaffinity.github.io/geoinst" target="_blank" rel="noopener" data-vi="Máy chủ dự phòng: rstaffinity.github.io/geoinst">Mirror: rstaffinity.github.io/geoinst</a>
+        </article>
+        <article class="net-card s-item">
+          <span class="net-org">Tennis</span>
+          <h3>Tennis Unified Library</h3>
+          <p data-vi="Cơ sở tri thức song ngữ: kỹ thuật cơ bản, phân tích cú đánh, thư viện huấn luyện và tài liệu kỹ thuật.">Bilingual knowledge base: fundamentals, stroke analysis, a coach library, and technical reference.</p>
+          <a class="net-link" href="https://tenniskb.github.io/" target="_blank" rel="noopener">tenniskb.github.io <svg class="ico"><use href="#i-external"/></svg></a>
+          <a class="net-mirror" href="https://tennis-unified.github.io/" target="_blank" rel="noopener" data-vi="Máy chủ dự phòng: tennis-unified.github.io">Mirror: tennis-unified.github.io</a>
+        </article>
+        <article class="net-card s-item">
+          <span class="net-org">Tai Chi</span>
+          <h3>TaichiNOW</h3>
+          <p data-vi="Cổng tri thức Thái Cực Quyền, Khí công, Y học cổ truyền và triết học Đạo gia — song ngữ.">Knowledge portal for Tai Chi Chuan, Qigong, traditional medicine, and Daoist philosophy — bilingual.</p>
+          <a class="net-link" href="https://taichikb.github.io/" target="_blank" rel="noopener">taichikb.github.io <svg class="ico"><use href="#i-external"/></svg></a>
+          <a class="net-mirror" href="https://taichinow.github.io/" target="_blank" rel="noopener" data-vi="Máy chủ dự phòng: taichinow.github.io">Mirror: taichinow.github.io</a>
+        </article>
+      </div>
+
+      <p class="net-note" data-vi="Tất cả các cổng đều tĩnh, không quảng cáo, không theo dõi — được xuất bản trực tiếp từ kho nội dung và có máy chủ dự phòng cho các miền chính.">Every portal is static, ad-free, and tracker-free — published straight from its content repository, with a fallback mirror for the main domains.</p>
+    </section>
+
+    <p class="empty-state" id="emptyState" hidden>
+      <strong data-vi="Không có kết quả.">No matches.</strong> <span data-vi="Thử một khung (&lt;em&gt;PMBOK&lt;/em&gt;), một tài liệu (&lt;em&gt;WBS&lt;/em&gt;) hoặc một rủi ro (&lt;em&gt;phình phạm vi&lt;/em&gt;).">Try a framework (<em>PMBOK</em>), an artifact (<em>WBS</em>), or a risk (<em>scope creep</em>).</span>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-text">ProPM<span class="accent">world</span></span>
+      <p data-vi="Hạ tầng tri thức quản lý dự án — bàn giao, quản trị chương trình và lợi ích trong một khung thống nhất." data-es="Infraestructura de conocimiento en gestión de proyectos — entrega, gobernanza de programas y beneficios en un solo marco.">Project management knowledge infrastructure — delivery, program governance and benefits in one frame.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer" data-vi-aria="Chân trang" data-es-aria="Pie de página">
+      <div>
+        <h4 data-vi="Khung năng lực" data-es="Marcos">Frameworks</h4>
+        <a href="#lifecycle" data-vi="Vòng đời">Lifecycle</a>
+        <a href="#convergence">Project / Program / Portfolio</a>
+        <a href="#delivery" data-vi="Bàn giao">Delivery</a>
+        <a href="#automation" data-vi="Hệ tri thức PM">PM BoK</a>
+      </div>
+      <div>
+        <h4 data-vi="Chiến lược" data-es="Estrategia">Strategy</h4>
+        <a href="#career" data-vi="Lộ trình sự nghiệp">Career roadmap</a>
+        <a href="#mba-strategy" data-vi="Chiến lược chương trình">Program strategy</a>
+        <a href="#risk-management" data-vi="Ma trận rủi ro">Risk matrix</a>
+        <a href="MBAPM/index.html" data-vi="Chương trình / PM">Programme / PM</a>
+        <a href="books/index.html" data-vi="Thư viện">Library</a>
+        <a href="mindmap/index.html" data-vi="Sơ đồ">Mind map</a>
+      </div>
+      <div>
+        <h4 data-vi="Mạng lưới" data-es="Red">Network</h4>
+        <a href="https://henryphamduc.github.io/" target="_blank" rel="noopener">Henry Phạm Đức</a>
+        <a href="https://probizintel.github.io/" target="_blank" rel="noopener">ProBizIntel</a>
+        <a href="https://geoinst.github.io/" target="_blank" rel="noopener">GeoInst</a>
+        <a href="https://tenniskb.github.io/" target="_blank" rel="noopener">Tennis KB</a>
+        <a href="https://taichikb.github.io/" target="_blank" rel="noopener">TaichiNOW</a>
+      </div>
+    </nav>
+  </div>
+  <div class="container footer-base">
+    <p>© <span id="year">2026</span> ProPMworld. <span data-vi="Bảo lưu mọi quyền. Dự án Hạ tầng Tri thức Quản lý Dự án." data-es="Todos los derechos reservados. Proyecto de Infraestructura de Conocimiento en Gestión de Proyectos.">All rights reserved. Project Management Knowledge Infrastructure Project.</span> <a href="mailto:pbizintel@gmail.com">pbizintel@gmail.com</a></p>
+    <p class="footer-target">propmworld.github.io</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top" data-vi-aria="Về đầu trang" data-es-aria="Volver arriba">
+  <svg class="ico"><use href="#i-up"/></svg>
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
