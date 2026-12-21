@@ -2,7 +2,7 @@
  "totals": {
   "files": 32912,
   "bytes": 34495351795,
-  "works": 185
+  "works": 245
  },
  "shelves": [
   {
@@ -397,11 +397,11 @@
    "id": "open-archive",
    "en": "Free PDF Archive",
    "vi": "Kho PDF Miễn phí",
-   "count": 40,
+   "count": 100,
    "formats": {
-    "PDF": 40
+    "PDF": 100
    },
-   "works": 40
+   "works": 100
   }
  ],
  "collections": [
@@ -507,8 +507,24 @@
    "shelf": "open-archive",
    "en": "Project Management Catalog — archive.org",
    "meta": "500 catalogued / 6,569 matches",
-   "ben": "Forty freely downloadable PDFs linked from the shared Drive folder, with the full 500-title catalog.",
-   "bvi": "Bốn mươi PDF tải tự do được liên kết từ thư mục Drive dùng chung, kèm danh mục 500 đầu sách."
+   "ben": "One hundred freely downloadable PDFs linked from the shared Drive folder, with the full 500-title catalog.",
+   "bvi": "Một trăm PDF tải tự do được liên kết từ thư mục Drive dùng chung, kèm danh mục 500 đầu sách."
+  },
+  {
+   "shelf": "open-archive",
+   "en": "Status — Project Management Books (archive.org → Drive)",
+   "meta": "100 PDFs · paused 2026-12-21",
+   "ben": "Verified in Drive: 100 PDFs, 60 added in this batch. Resume after DTIC_ADA624598.",
+   "bvi": "Đã kiểm chứng trên Drive: 100 PDF, 60 tệp ở đợt này. Tiếp tục sau DTIC_ADA624598.",
+   "url": "https://docs.google.com/document/d/1KgnG1H5Y7o0ZKxc1PUsYRy54d8fTLt4O/edit?usp=drivesdk"
+  },
+  {
+   "shelf": "open-archive",
+   "en": "Status — Project Management Books (archive.org → Drive)",
+   "meta": "100 PDFs · paused 2026-12-21",
+   "ben": "Verified in Drive: 100 PDFs, 60 added in this batch. Resume after DTIC_ADA624598.",
+   "bvi": "Đã kiểm chứng trên Drive: 100 PDF, 60 tệp ở đợt này. Tiếp tục sau DTIC_ADA624598.",
+   "url": "https://docs.google.com/document/d/1KgnG1H5Y7o0ZKxc1PUsYRy54d8fTLt4O/edit?usp=drivesdk"
   }
  ]
 }
