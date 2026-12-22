@@ -2,7 +2,7 @@
  "totals": {
   "files": 32912,
   "bytes": 34495351795,
-  "works": 245
+  "works": 468
  },
  "shelves": [
   {
@@ -397,11 +397,11 @@
    "id": "open-archive",
    "en": "Free PDF Archive",
    "vi": "Kho PDF Miễn phí",
-   "count": 100,
+   "count": 323,
    "formats": {
-    "PDF": 100
+    "PDF": 323
    },
-   "works": 100
+   "works": 323
   }
  ],
  "collections": [
@@ -513,17 +513,17 @@
   {
    "shelf": "open-archive",
    "en": "Status — Project Management Books (archive.org → Drive)",
-   "meta": "100 PDFs · paused 2026-12-21",
-   "ben": "Verified in Drive: 100 PDFs, 60 added in this batch. Resume after DTIC_ADA624598.",
-   "bvi": "Đã kiểm chứng trên Drive: 100 PDF, 60 tệp ở đợt này. Tiếp tục sau DTIC_ADA624598.",
+   "meta": "323 PDFs · complete 2026-12-22",
+   "ben": "Verified in Drive: 323 catalog PDFs (~2.50 GB) — all freely-downloadable in catalogued 500 complete.",
+   "bvi": "Đã kiểm chứng trên Drive: 323 PDF (~2,50 GB) — hoàn tất toàn bộ sách tải tự do trong 500 mục.",
    "url": "https://docs.google.com/document/d/1KgnG1H5Y7o0ZKxc1PUsYRy54d8fTLt4O/edit?usp=drivesdk"
   },
   {
    "shelf": "open-archive",
    "en": "Status — Project Management Books (archive.org → Drive)",
-   "meta": "100 PDFs · paused 2026-12-21",
-   "ben": "Verified in Drive: 100 PDFs, 60 added in this batch. Resume after DTIC_ADA624598.",
-   "bvi": "Đã kiểm chứng trên Drive: 100 PDF, 60 tệp ở đợt này. Tiếp tục sau DTIC_ADA624598.",
+   "meta": "323 PDFs · complete 2026-12-22",
+   "ben": "Verified in Drive: 323 catalog PDFs (~2.50 GB) — all freely-downloadable in catalogued 500 complete.",
+   "bvi": "Đã kiểm chứng trên Drive: 323 PDF (~2,50 GB) — hoàn tất toàn bộ sách tải tự do trong 500 mục.",
    "url": "https://docs.google.com/document/d/1KgnG1H5Y7o0ZKxc1PUsYRy54d8fTLt4O/edit?usp=drivesdk"
   }
  ]
