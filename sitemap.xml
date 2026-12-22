@@ -38,4 +38,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://propmworld.github.io/podcast/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://propmworld.github.io/podcast/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://propmworld.github.io/vi/podcast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://propmworld.github.io/podcast/"/>
+  </url>
+  <url>
+    <loc>https://propmworld.github.io/vi/podcast/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
