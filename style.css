@@ -303,7 +303,7 @@ em { font-style: italic; color: var(--text); }
 .intro-text { margin-top: 20px; color: var(--text-2); max-width: 78ch; }
 
 /* ---------- 01 sector chain ---------- */
-.sector-chain { display: grid; grid-template-columns: 1fr 26px 1fr 26px 1fr 26px 1fr; align-items: stretch; margin-top: 26px; }
+.sector-chain { display: grid; grid-template-columns: minmax(0,1fr) 20px minmax(0,1fr) 20px minmax(0,1fr) 20px minmax(0,1fr) 20px minmax(0,1fr); align-items: stretch; margin-top: 26px; }
 .sector-card {
   position: relative; background: var(--panel-2); border: 1px solid var(--line);
   border-radius: var(--r); padding: 20px 18px; display: flex; flex-direction: column;
@@ -850,7 +850,7 @@ em { font-style: italic; color: var(--text); }
 }
 .gateway-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(238px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(238px,100%), 1fr));
   gap: 10px;
 }
 .gw {
@@ -913,4 +913,26 @@ em { font-style: italic; color: var(--text); }
 
 @media (max-width: 620px) {
   .gateway-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- card-grid guard (2026-12-30): no narrow/distorted cards ----------
+   Root cause of the narrow "Closing" card: .sector-chain had 7 tracks
+   (4 cards + 3 chevrons) for 9 items (5 cards + 4 chevrons), so card 5
+   landed in a 26px chevron track. Fixed above to 9 tracks; below, every
+   front-page card grid gets a minimum card width and clean breakpoints.
+   EN/VI/ES share this stylesheet + index.html language toggle. */
+.sector-card, .conv-card, .split-card, .phase-card, .doc-card, .pillar-card,
+.risk-card, .analytics-card, .ref-card, .net-card, .gw, .stat { min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 1180px) {
+  /* 5 process cards no longer fit at >=190px: 3 + 2, chevrons hidden */
+  .sector-chain { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .sector-chain .chain-link { display: none; }
+}
+@media (max-width: 940px) {
+  .sector-chain { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tri-grid { grid-template-columns: repeat(auto-fill, minmax(min(260px,100%), 1fr)); }
+}
+@media (max-width: 640px) {
+  .sector-chain { grid-template-columns: 1fr; }
+  .split-compare, .milestone-pair, .analytics-pair, .net-grid { grid-template-columns: 1fr; }
 }
