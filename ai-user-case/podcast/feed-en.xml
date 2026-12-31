@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>AI User Case, Practice, and Project Management in action (EN)</title>
+<link>https://henryphamduc.github.io/ecosystem/</link><language>en-us</language>
+<description>Ecosystem map, key sites and benefits, FlowOS-42, Gantt, registry, mesh and QA. Start: https://henryphamduc.github.io/ecosystem/ Framework: https://propmworld.github.io/ai-user-case/ YouTube: https://www.youtube.com/playlist?list=PLKakA72qmco4</description><itunes:image href="https://propmworld.github.io/ai-user-case/cover-en-1024.jpg"/>
+<item><title>S1E1 — 42 Projects, One Autonomous Team</title><description>Ecosystem map, key sites and benefits, FlowOS-42, Gantt, registry, mesh and QA. Start: https://henryphamduc.github.io/ecosystem/</description><pubDate>Thu, 31 Dec 2026 04:00:00 +0000</pubDate>
+<guid isPermaLink="false">ai-user-case-s1e1-en-2026-12-31</guid>
+<enclosure url="https://propmworld.github.io/ai-user-case/ai-user-case-s1e1-en.mp3" length="9563565" type="audio/mpeg"/>
+<itunes:duration>3:59</itunes:duration><itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://propmworld.github.io/ai-user-case/cover-en-1024.jpg"/></item>
+</channel></rss>

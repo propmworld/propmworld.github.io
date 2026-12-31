@@ -1,0 +1,26 @@
+{
+  "planned_url": "https://propmworld.github.io/ai-user-case/",
+  "status": "framework banked local, NOT published, access held",
+  "seasons": 10,
+  "cast": [
+    "Alex",
+    "MCC",
+    "Maya",
+    "Van",
+    "ProK",
+    "Luna",
+    "HP074",
+    "TP761",
+    "PBBCCA",
+    "RSTA",
+    "CWM",
+    "AG",
+    "Henry"
+  ],
+  "schedule": {
+    "qa": "2027-01-06",
+    "tennis_launch": "2027-01-09/11",
+    "taichikb": "2027-01-12/18",
+    "close": "2027-01-19"
+  }
+}
